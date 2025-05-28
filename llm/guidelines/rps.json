@@ -231,32 +231,14 @@
         "vehiculos": [],
         "conductores": [],
         "tipos_de_operacion": [],
-        "bor": [],
+        "bor": ["BORs toman 7 días en honrarse, se necesita carta membreteada."],
         "autoridades_adicionales": [],
         "otros": [
           "NO SOMETER CON RPS SI YA SE SOMETIÓ CON LSR.",
           "Hacen AL, PD, MTC y GL, no disponibles en Monolin.",
           "No hacen AL para riesgos con Broker Authority ni Household Good Mover.",
           "Con Canal podemos obtener créditos o mejorar precio siempre que no haya alertas.",
-          "Múltiples reglas para new ventures, long haul, licencias, experiencia y exposiciones (ver prompt)."
-        ]
-      }
-    },
-    {
-      "nombre": "Canal",
-      "rating": "A- (Excellent)",
-      "estados_de_acceso": [],
-      "coberturas": [],
-      "guidelines": {
-        "experiencia_de_negocio": [],
-        "mercancias": [],
-        "radio_de_operacion": [],
-        "vehiculos": [],
-        "conductores": [],
-        "tipos_de_operacion": [],
-        "bor": ["BORs toman 7 días en honrarse, se necesita carta membreteada."],
-        "autoridades_adicionales": [],
-        "otros": [
+          "Múltiples reglas para new ventures, long haul, licencias, experiencia y exposiciones (ver prompt).",
           "Detalles de dumps: ≥2 años en el negocio, arena y grava, ≤2 unidades, no basura ni landfill.",
           "Pickups: ≥3 años, Dually Type Trucks, Fifth Wheel Hitch, CDL con ≥2 años, no uso personal ni residencia.",
           "Ver detalles por estado en presentación de Canal (link en prompt)."

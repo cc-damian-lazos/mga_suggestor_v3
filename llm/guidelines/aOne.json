@@ -52,6 +52,7 @@
     "endosos": [
       "Para activar el endoso nos van a pedir revisar y firmar el invoice como confirmación.",
       "Luego de que se cancela una póliza por no pago y se reciba una reinstalación, la primera reinstalación no tendrá ningún costo, de la segunda en adelante la reinstalación tendrá un costo de $50.00.",
+      "Pueden endosar 2 drivers en pólizas de 1 unidad, pero si no se ingresa otro vehículo, pueden generar sobrecargos.",
       "Cada Additional Insured tendrá un costo de $100.00.",
       "No ofrecen blanket insured."
     ],
@@ -106,7 +107,7 @@
           "No aceptan drivers con 3 o más accidentes en los últimos 3 años.",
           "No aceptan drivers con más de 4 violaciones menores.",
           "El conviction date en el MVR, es la fecha que tienen en cuenta para determinar la antigüedad de las violaciones.",
-          "No aceptan Los dueños con licencia diferente al estado de residencia."
+          "No aceptan los dueños con licencia diferente al estado de residencia."
         ],
         "tipos_de_operacion": [
           "For-Hire and Private Carrier.",
@@ -114,7 +115,6 @@
           "Pueden cotizar household goods movers.",
           "Pueden tomar auto haulers, siempre y cuando no sean pickups (no harán el cargo de estos auto haulers).",
           "Pueden hacer liability para US Mail.",
-          "Pueden endosar 2 drivers en pólizas de 1 unidad, pero si no se ingresa otro vehículo, pueden generar sobrecargos.",
           "Pueden tomar Vans mientras que el vehículo cumpla con los guidelines.",
           "No aceptan Pickup trucks.",
           "No aceptan Towing.",
