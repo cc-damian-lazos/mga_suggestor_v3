@@ -6,9 +6,9 @@ from llm.functions import get_mga_data_from_files, create_documents_from_mga_dat
 
 blp = Blueprint('vectorstore', __name__)
 
-@blp.route('/vectorstore')
+@blp.route('/vectorstore', methods=['GET'])
 def vectorize_json_files():
-    mgas_data = get_mga_data_from_files()
+    mgas_data = get_mga_data_from_files() 
     
     documents = create_documents_from_mga_data(mgas_data)
     

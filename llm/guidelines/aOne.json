@@ -107,7 +107,7 @@
           "No aceptan drivers con 3 o más accidentes en los últimos 3 años.",
           "No aceptan drivers con más de 4 violaciones menores.",
           "El conviction date en el MVR, es la fecha que tienen en cuenta para determinar la antigüedad de las violaciones.",
-          "No aceptan los dueños con licencia diferente al estado de residencia."
+          "No aceptan los dueños con licencia diferente al estado del negocio."
         ],
         "tipos_de_operacion": [
           "For-Hire and Private Carrier.",
