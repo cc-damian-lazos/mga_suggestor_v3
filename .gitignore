@@ -1,7 +1,8 @@
-test.py
-gist.md
-trash_preguntas_prescritas.py
 .env
+gist.md
+test.md
 .vscode/
 .flaskenv
 __pycache__/
+llm/prompts/flat.txt
+trash_preguntas_prescritas.py

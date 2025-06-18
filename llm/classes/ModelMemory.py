@@ -14,6 +14,13 @@ class ModelMemory:
         )
         return memory
     
+    # def summary_buffer(self):
+    #     memory = ConversationSummaryBufferMemory(
+    #         llm=model,
+    #         return_messages=True,
+    #         memory_key="chat_history"
+    #     )
+    
     def KG_memory(self) -> ConversationKGMemory:
         memory = ConversationKGMemory(
             llm=model,

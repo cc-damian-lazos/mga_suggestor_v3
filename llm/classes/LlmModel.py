@@ -1,3 +1,5 @@
+import os
+
 from langchain_ollama.llms import OllamaLLM
 
 
@@ -15,5 +17,5 @@ class LlmModel():
         return model
     
     def select_codecraft_server(self, temperature=0):
-        model = OllamaLLM(base_url='http://18.204.210.161:11434', model='codegemma', temperature=temperature, verbose=True)
+        model = OllamaLLM(base_url=os.getenv('LLM_CODECRAFT_SERVER'), default=None, model='codegemma', temperature=temperature, verbose=True)
         return model
