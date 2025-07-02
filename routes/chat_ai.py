@@ -19,5 +19,5 @@ def chat_to_llm():
         'question': user_message,
         'messages': chat_history
     }
-    graph_response = graph.graph_for_market_suggestions(state)    
+    graph_response = graph.graph_for_questions_support(state)    
     return jsonify({'response': graph_response['response']})

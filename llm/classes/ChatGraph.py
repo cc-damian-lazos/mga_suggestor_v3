@@ -2,7 +2,7 @@ from typing import TypedDict, List, Union
 from langchain.schema import BaseMessage
 from langgraph.graph import StateGraph, END
 
-from llm.functions import (
+from llm.nodes import (
     node_extract_mga_name,
     node_retrieve_context,
     node_generate_response,
@@ -17,8 +17,8 @@ class ChatState(TypedDict):
 
 class ChatGraph:
     chat_history = []
-
-    def graph_for_market_suggestions(self, state):
+    
+    def graph_for_questions_support(self, state):
         state_graph = StateGraph(state_schema=ChatState)
 
         state_graph.add_node('extract_mga_name', node_extract_mga_name)
@@ -32,3 +32,10 @@ class ChatGraph:
 
         compiled_graph = state_graph.compile()
         return compiled_graph.invoke(state)
+
+    def graph_for_market_suggestions(self, state):
+        pass
+    
+    def graph_for_mga_guidelines_obtaining(self, state):
+        pass
+        

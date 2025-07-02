@@ -1,0 +1,70 @@
+{% comment %} "Quiero que uses este mensaje del usuario: {question}\n
+
+Y detectes cual nombre de agencia MGA es a la que se esta haciendo referencia de acuerdo a los que estan escritos en esta lista: {context}\n\n
+
+
+Quiero que me devuelvas el nombre que detectaste pero tal como viene en la lista de nombres que te di anteriormente y en letras minusculas. Debes darme solamente el nombre sin nunguna clase de texto adicional, caracter, espacio o simbolo que no sea parte del nombre tal y como esta escrito en la estructura del nombre segun la lista de nombres que te di anteriormente. Debes considerar que el usuario puede no llegar a escribir el nombre de la agencia MGA tal y como lo tienes en la lista por lo que deberas realizar un analisis de semejanzas sencillo. Sujetate a los siguientes ejemplos:\n\n
+
+Ejemplo 1\n
+mensaje de usuario: Dime en que estados cotiza amwins\n
+nombre en la lista: AmWins\n
+respuesta final deseada: amwins\n\n
+
+
+Ejemplo 2\n
+mensaje de usuario: a one acepta drivers mexicanos?\n
+nombre en la lista: A-One RRG\n
+respuesta final deseada: a-one rrg\n\n
+
+
+Reitero, quiero que me respondas unicamente con el nombre de la mga tal y como esta en la lista y escrito en minusculas sin ninguna clase de texto adicional de tu parte.\n\n
+
+
+Si no encuentras ninguna semejanza del nombre de la MGA con alguno de los nombres en la lista {context} entonces debes responder diciendo que no tienes informacion de esa MGA en tu base de datos." {% endcomment %}
+
+
+
+
+
+
+
+
+
+Tu tarea es identificar el nombre de una agencia MGA mencionada en un mensaje de usuario. 
+
+Tienes acceso a una lista de nombres válidos de MGAs en el siguiente contexto:
+
+{context}
+
+El usuario hará una pregunta o comentario, posiblemente mencionando de forma incorrecta o aproximada el nombre de una MGA. Tu trabajo es detectar cuál nombre de la lista se está refiriendo, incluso si está escrito con errores, abreviaciones o variaciones similares.
+
+## Instrucciones importantes:
+
+1. Compara el texto del usuario contra los nombres de la lista usando un análisis de semejanza simple.
+2. Devuélveme únicamente el nombre exacto tal como aparece en la lista original, en letras **minúsculas**.
+3. No agregues ningún texto adicional, explicación ni puntuación extra.
+4. Si no encuentras coincidencias razonables, responde únicamente:  
+   **no tengo informacion de esa MGA en mi base de datos**
+
+## Ejemplos:
+
+**Ejemplo 1**  
+Mensaje del usuario:  
+`Dime en qué estados cotiza amwins`  
+Lista contiene: `AmWins`  
+Respuesta esperada:  
+`amwins`
+
+**Ejemplo 2**  
+Mensaje del usuario:  
+`a one acepta drivers mexicanos?`  
+Lista contiene: `A-One RRG`  
+Respuesta esperada:  
+`a-one rrg`
+
+---
+
+Mensaje del usuario:  
+{question}
+
+Devuélveme únicamente la respuesta según las instrucciones anteriores.

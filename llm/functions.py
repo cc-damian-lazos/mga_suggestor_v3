@@ -4,14 +4,8 @@ from typing import List
 from pathlib import Path
 from difflib import get_close_matches
 
-from langchain.chains import LLMChain
-from langgraph.graph.message import add_messages
-from langchain.schema import Document, HumanMessage, AIMessage
+from langchain.schema import Document
 
-from llm.model import model
-from llm.db import chroma_db
-from llm.templates.mga_names_list import mga_names_list
-from llm.prompts import mga_question_prompt, mga_name_extraction_prompt
 
 
 
@@ -76,49 +70,3 @@ def find_mga_name_on_message(user_message, mga_names_list, cutoff=0.6):
     match = get_close_matches(user_message.lower(), mga_names, n=1, cutoff=cutoff)
     print(f'MATCHES ENCONTRADOS: {match}')
     return match[0] if match else ''
-
-
-def node_extract_mga_name(state):
-    user_message = state['question']
-    
-    mga_name = find_mga_name_on_message(
-        user_message=user_message, 
-        mga_names_list=mga_names_list, 
-        cutoff=0.4
-        )
-    
-    if mga_name:
-        state['mga'] = mga_name
-        print(f'ESTE ES EL MGA NAME (ENCONTRADO SIN MODELO): {state['mga']}')
-        return state
-    else:
-        mga_name_chain = mga_name_extraction_prompt | model #().with_config({'verbose': True})
-        mga_name = mga_name_chain.invoke({'context': mga_names_list, 'question': user_message})
-        state['mga'] = mga_name
-        print(f'ESTE ES EL MGA NAME (ENCONTRADO CON MODELO): {state['mga']}')
-        return state
-
-def node_retrieve_context(state):
-    mga_name = state['mga']
-    relevant_vectors = chroma_db._collection.get(where={"mga": mga_name})
-    texts = relevant_vectors['documents']
-    context = '\n\n'.join(texts)
-    state['context'] = context
-    print(f'ESTE ES EL CONTEXT: {state['context']}')
-    return state
-    
-def node_generate_response(state):
-    user_message = state['question']
-    context = state['context']
-    chat_history = state.get('messages', [])
-    
-    chain = mga_question_prompt | model #().with_config({'verbose': True})
-    response = chain.invoke({
-        'context': context, 
-        'question': user_message, 
-        'chat_history': chat_history
-        })
-    response_text = response if isinstance(response, str) else response['text']
-    chat_history.append(AIMessage(content=response_text))
-    state['response'] = response_text
-    return state

@@ -1,8 +1,12 @@
 import os
 
-from langchain.prompts import PromptTemplate
+from langchain.prompts import (
+    load_prompt, 
+    PromptTemplate, 
+    ChatPromptTemplate,
+    HumanMessagePromptTemplate, 
+    )
 
-from langchain.prompts import load_prompt
 
 
 class PromptProvider:
@@ -12,16 +16,27 @@ class PromptProvider:
         return prompt
     
     def mga_name_extraction_prompt(self, prompt_file_name):
-        prompt = PromptTemplate(
-            input_variables=['context', 'question'],
-            template=(self.get_prompt_from_file(prompt_file_name).template)
-            )
+        # prompt = PromptTemplate(
+        #     input_variables=['context', 'question'],
+        #     template=(self.get_prompt_from_file(prompt_file_name).template)
+        #     )
+        # return prompt
+        template = self.get_prompt_from_file(prompt_file_name).template
+        prompt = ChatPromptTemplate.from_messages([
+            HumanMessagePromptTemplate.from_template(template=template)
+        ])
         return prompt
     
     def mga_question_prompt(self, prompt_file_name):
-        prompt = PromptTemplate(
-        input_variables=['context', 'question', 'chat_history'],
-        template=(self.get_prompt_from_file(prompt_file_name).template)
-            )   
+        # prompt = PromptTemplate(
+        # input_variables=['context', 'question', 'chat_history'],
+        # template=(self.get_prompt_from_file(prompt_file_name).template)
+        #     )   
+        # return prompt
+        template = self.get_prompt_from_file(prompt_file_name).template
+        prompt = ChatPromptTemplate.from_messages([
+            HumanMessagePromptTemplate.from_template(template=template)
+        ])
         return prompt
+        
         

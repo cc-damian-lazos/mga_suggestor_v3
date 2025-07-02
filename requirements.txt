@@ -19,6 +19,7 @@ coloredlogs==15.0.1
 dataclasses-json==0.6.7
 Deprecated==1.2.18
 distro==1.9.0
+dnspython==2.7.0
 durationpy==0.9
 fastapi==0.115.12
 filelock==3.18.0
@@ -95,6 +96,8 @@ pydantic==2.11.4
 pydantic-settings==2.9.1
 pydantic_core==2.33.2
 Pygments==2.19.1
+pymongo==4.13.2
+pypdf==5.6.1
 PyPika==0.48.9
 pyproject_hooks==1.2.0
 python-dateutil==2.9.0.post0
