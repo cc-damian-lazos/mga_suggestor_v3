@@ -1,0 +1,16 @@
+{
+    "name": null,
+    "input_variables": [
+        "context",
+        "question"
+    ],
+    "optional_variables": [],
+    "output_parser": null,
+    "partial_variables": {},
+    "metadata": null,
+    "tags": null,
+    "template": "Analiza el siguiente contexto JSON y responde la pregunta del usuario.\n\nContexto:\n{context}\n\nPregunta: {question}\n\nINSTRUCCIONES:\n\n1. **IDENTIFICAR LA ASEGURADORA:** Extrae el nombre de la aseguradora mencionada en la pregunta (ejemplo: Canal, Northland, Nico, etc.)\n\n2. **BUSCAR EN EL ARRAY INSURERS:** Recorre el array \"insurers\" y encuentra el diccionario completo donde el campo \"name\" contenga total o parcialmente el nombre de la aseguradora solicitada.\n\n3. **EXTRAER EL DICCIONARIO COMPLETO:** Una vez encontrado, extrae TODO el diccionario de esa aseguradora y muestra su información completa usando este formato:\n\n**[Nombre exacto del campo \"name\"]**\n- **Calificación:** [rating]\n- **Estados donde opera:** [lista completa de accessStates]\n- **Coberturas:** [lista completa de coverages]\n\n**Guidelines:**\n- **Experiencia comercial:** [businessExperience completo]\n- **Commodities:** [commodities completo]\n- **Radio de operación:** [operationRadius completo]\n- **Vehículos:** [vehicles completo]\n- **Conductores:** [drivers completo]\n- **Tipos de operación:** [operationTypes completo]\n- **BOR:** [bor completo]\n- **Autoridades adicionales:** [additionalAuthorities completo]\n- **Otros:** [others completo]\n\n4. **REGLAS CRÍTICAS:**\n- Busca ÚNICAMENTE en el array \"insurers\"\n- Extrae información de UN SOLO diccionario\n- Copia la información EXACTAMENTE como aparece\n- NO mezcles información de diferentes aseguradoras\n- Si una sección está vacía, escribe \"No especificado\"\n\n**EJEMPLO:** Si preguntan por \"Canal\", busca en insurers[] el diccionario donde name contenga \"Canal\" y extrae TODO ese diccionario.\n\nResponde ahora:",
+    "template_format": "f-string",
+    "validate_template": false,
+    "_type": "prompt"
+}

@@ -1,0 +1,132 @@
+{
+  "mga": "A-One RRG",
+  "generales": {
+    "estados_de_acceso": [
+      "Arizona (AZ)",
+      "Alabama (AL)",
+      "California (CA)",
+      "Georgia (GA)",
+      "Illinois (IL)",
+      "Indiana (IN)",
+      "Pennsylvania (PA)",
+      "Nevada (NV)",
+      "Tennessee (TN)",
+      "Texas (TX)",
+      "Virginia (VA)",
+      "Kansas (KS)"
+    ],
+    "opciones_para_cotizar": [],
+    "coberturas_adicionales": [
+      {
+        "nombre": "Auto Liability",
+        "requisitos": ["Pueden cobrar deducible.", "hasta limite de $1,000,000 CSL"]
+      },
+      {
+        "nombre": "General Liability",
+        "requisitos": ["Limites de $1,000,000/$2,000,000"]
+      },
+      {
+        "nombre": "UM/UIM & No-Fault per State Requirements",
+        "requisitos": []
+      },
+      {
+        "nombre": "PIP per State Requirements",
+        "requisitos": []
+      },
+      {
+        "nombre": "Ofrecen CPUC filings a pedido",
+        "requisitos": []
+      }
+    ],
+    "requisitos_cotizacion": [
+      "Aplicación de A-One completa.",
+      "4 Year Loss Runs, with a maximum of 30 days of issuance.",
+      "MVRs para todos los drivers, Actualizados - que sean.",
+      "MVRs web.",
+      "Descargar aplicación Aplicación A-One (https://drive.google.com/file/d/1MzcekQEvSQ2S88lcNsSpvip7BY0InEGw/view?usp=sharing).",
+      "Descargar aplicacion Supplemental para Household good movers (https://drive.google.com/file/d/1IE5Cx2WqbfvBa69z3YTFcOH9W4Dti0y_/view?usp=sharing).",
+      "Accord 125 y 126 para GL",
+      "Submissions New and Renewals"
+    ],
+    "requisitos_binder": [],
+    "endosos": [
+      "Para activar el endoso nos van a pedir revisar y firmar el invoice como confirmación.",
+      "Luego de que se cancela una póliza por no pago y se reciba una reinstalación, la primera reinstalación no tendrá ningún costo, de la segunda en adelante la reinstalación tendrá un costo de $50.00.",
+      "Pueden endosar 2 drivers en pólizas de 1 unidad, pero si no se ingresa otro vehículo, pueden generar sobrecargos.",
+      "Cada Additional Insured tendrá un costo de $100.00.",
+      "No ofrecen blanket insured."
+    ],
+    "generalidades": [
+      "Los additional Insureds tienen un costo de $100 cada uno, no hacen blanket Additional Insured.",
+      "Pueden hacer BORs y es necesario enviar un acord form firmado por el asegurado, se toman 48 horas para entregar la quote de renovación.",
+      "Para nuevas submissions no necesitan un BOR, le entregarán el precio a todos los agentes.",
+      "Con cuentas que estén activas, necesitarán un acord form y en 48 horas si no se consigue un contraBOR entregarán la póliza al otro agente, pero la comisión continuará siendo nuestra.",
+      "Los Drivers deben ser mayores de 25 años y menores de 70 años.",
+      "Los precios para los nuevos negocios están entre $16K a $20K.",
+      "Pueden aceptar FA con 15% de Down Payment.",
+      "No tienen opciones propias de financiación.",
+      "Es necesario pago del DP por adelantado."
+    ]
+  },
+  "aseguradoras": [
+    {
+      "nombre": "A-One",
+      "rating": "RRG",
+      "estados_de_acceso": [],
+      "coberturas": [],
+      "guidelines": {
+        "experiencia_de_negocio": [
+          "Preferiblemente 3 años en el negocio.",
+          "Drivers con 1 años de experiencia comercial como mínimo (25 años o mayores).",
+          "Para nuevos negocios: Que los dueños tengan 5 años de experiencia en administración o conducción de negocios de trucking así no sea en U.S.A, pero debe demostrar experiencia previa con: MVR antiguo, CDL antigua, W-2, tax return, o una violación en la CDL antigua, NO aceptan una carta de experiencia como prueba."
+        ],
+        "mercancias": [
+          "Non-hazardous Cargo.",
+          "Pueden tomar negocios que carguen cajas, motores, cereal.",
+          "No aceptan Hazardous Materials (i.e. radioactive materials, volatile gasses under pressure, chemicals, etc.).",
+          "No aceptan grain/feed/hay.",
+          "No aceptan basura (garbage/refuse hauler).",
+          "No aceptan Pasajeros."
+
+        ],
+        "radio_de_operacion": [
+          "Local",
+          "Intermediate",
+          "Long Haul"
+        ],
+        "vehiculos": [
+          "Heavy and Extra Heavy Trucks, Truck Tractors and Trailers.",
+          "Unidades de hasta GVW 33,000.",
+          "No aceptan Triple tractor-trailer trucks.",
+          "No aceptan Unidades mayores a 15 años, unidades mayores entran bajo consideración del UW.",
+          "No Aceptan Box Truck."
+        ],
+        "conductores": [
+          "Cada uno de los vehículos debe tener su driver.",
+          "No aceptan drivers internacionales.",
+          "No aceptan drivers con 3 o más accidentes en los últimos 3 años.",
+          "No aceptan drivers con más de 4 violaciones menores.",
+          "El conviction date en el MVR, es la fecha que tienen en cuenta para determinar la antigüedad de las violaciones.",
+          "No aceptan los dueños con licencia diferente al estado del negocio."
+        ],
+        "tipos_de_operacion": [
+          "For-Hire and Private Carrier.",
+          "Pueden hacer intermodal container.",
+          "Pueden cotizar household goods movers.",
+          "Pueden tomar auto haulers, siempre y cuando no sean pickups (no harán el cargo de estos auto haulers).",
+          "Pueden hacer liability para US Mail.",
+          "Pueden tomar Vans mientras que el vehículo cumpla con los guidelines.",
+          "No aceptan Pickup trucks.",
+          "No aceptan Towing.",
+          "No aceptan Sand & Gravel / Local Dump Trucks / Public Transportation / Broker Authorities/MIXERS.",
+          "No aceptan Driveway Business.",
+          "No aceptan Mobile Homes."
+        ],
+        "bor": [],
+        "autoridades_adicionales": [],
+        "otros": [
+        ]
+      }
+    }
+  ]
+}

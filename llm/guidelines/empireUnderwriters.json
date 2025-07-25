@@ -1,282 +1,284 @@
 {
-  "mga": "Empire Underwriters",
-  "generales": {
-    "estados_de_acceso": [
-      "Texas (TX)",
-      "Florida (FL)",
-      "California (CA)",
-      "Arizona (AZ)",
-      "Nevada (NV)",
-      "Colorado (CO)",
-      "North Carolina (NC)",
-      "Alabama (AL)"
-    ],
-    "opciones_para_cotizar": [
-      "United Specialty Insurance Company, rate A (Excellent)",
-      "Century Insurance Company, rate B++ (Good)",
-      "Westchester Fire Insurance Company, rate A++ (Superior) Cargo",
-      "W.R Berkley Corporation, rate A (Excellent) (Garage Liability - Dealers Open Lot - Garage Keepers Legal Liability)",
-      "Kinsale Insurance, rate A-(Excellent) (Cargo)"
-    ],
-    "coberturas_adicionales": [
-      { "nombre": "Motor Truck Cargo", "requisitos": [] },
-      { "nombre": "General Liability", "requisitos": [] },
-      { "nombre": "Workers Compensation", "requisitos": [] },
-      { "nombre": "Garage-Dealers o Auto repairs", "requisitos": [] },
-      { "nombre": "Garage Liability", "requisitos": [] },
-      { "nombre": "Dealers Open Lot", "requisitos": [] },
-      { "nombre": "Garage Keepers Legal Liability", "requisitos": [] }
-    ],
-    "requisitos_cotizacion": [
-      "Podemos utilizar nuestra aplicación.",
-      "GL: ACORD forms 125 y 126.",
-      "Loss Runs para las coberturas requeridas (si ha tenido experiencia anterior).",
-      "MVRs los requiere el underwriter.",
-      "Trabajan de 10:00 AM hasta las 7:00 PM.",
-      "En caso de Workers Compensation. Acord 130.",
-      "En caso de Workers Compensation. 3 años de pérdidas.",
-      "En caso de Workers Compensation. No aceptan financiamientos.",
-      "En caso de Workers Compensation. Supplemental para trucking"
-    ],
-    "requisitos_binder": [
-      "Aplicaciones firmadas.",
-      "MVRs de todos los drivers.",
-      "Diligent Effort for TX firmada si es con United Specialty.",
-      "Copia firmada del finance agreement.",
-      "Es necesario pago del DP por adelantado.",
-      "Aplicación para solicitud de filings del cargo."
-    ],
-    "endosos": [],
-    "generalidades": [
-      "Con menos de 3 años en el negocio el Cargo Máximo que hacen es de $100k y el premium mínimo de $2,500.",
-      "Si un riesgo buscando MTC tiene 3 o más años en el negocio y con un historial de pérdidas limpio, el premium mínimo será $1,250 y una cobertura máxima de $ 250,000.",
-      "Drivers con varias violaciones serán declinados.",
-      "No aceptan Auto Haulers en ningún estado.",
-      "El tiempo de respuesta a los sometimientos es de entre 24 y 48 horas.",
-      "Tienen opciones propias de financiamiento pero se puede utilizar First Insurance Funding.",
-      "Son muy demorados para responder.",
-      "Workers class code: Trucking -Transportation - 7219; Towing Operations - 7228; Amazon Delivery Partners - 7231; Package Delivery -7231; Parcel Delivery -7231; Medical Transportation - 7332; Moving and Storage - 8293; Furniture Delivery -8293; Sand and Gravel - 8232; Cement Trucks - 7228; Refuse Hauling - 9403; Livestock Hauling - 7219; Gas and Oil Dealers - 8350.",
-      "NAIC/SIC Trucking: 484110: General Freight Trucking, Local (4212: Local trucking, without storage); 484121: General Freight Trucking, Long-Distance, Truckload (4213: Trucking, except local).",
-      "Online rater Workers comp: http://www.rater.coverageloop.com/Account/Login"
+    "mga": {
+        "name": "Empire Underwriters"
+    },
+    "details": {
+        "accessStates": [
+            {"name": "Texas (TX)"},
+            {"name": "Florida (FL)"},
+            {"name": "California (CA)"},
+            {"name": "Arizona (AZ)"},
+            {"name": "Nevada (NV)"},
+            {"name": "Colorado (CO)"},
+            {"name": "North Carolina (NC)"},
+            {"name": "Alabama (AL)"}
+        ],
+        "quotingOptions": [
+            "United Specialty Insurance Company, rate A (Excellent)",
+            "Century Insurance Company, rate B++ (Good)",
+            "Westchester Fire Insurance Company, rate A++ (Superior) Cargo",
+            "W.R Berkley Corporation, rate A (Excellent) (Garage Liability - Dealers Open Lot - Garage Keepers Legal Liability)",
+            "Kinsale Insurance, rate A-(Excellent) (Cargo)"
+        ],
+        "additionalCoverages": [
+            { "name": "Motor Truck Cargo", "requirements": [] },
+            { "name": "General Liability", "requirements": [] },
+            { "name": "Workers Compensation", "requirements": [] },
+            { "name": "Garage-Dealers o Auto repairs", "requirements": [] },
+            { "name": "Garage Liability", "requirements": [] },
+            { "name": "Dealers Open Lot", "requirements": [] },
+            { "name": "Garage Keepers Legal Liability", "requirements": [] }
+        ],
+        "quotingRequirements": [
+            "Podemos utilizar nuestra aplicación.",
+            "GL: ACORD forms 125 y 126.",
+            "Loss Runs para las coberturas requeridas (si ha tenido experiencia anterior).",
+            "MVRs los requiere el underwriter.",
+            "Trabajan de 10:00 AM hasta las 7:00 PM.",
+            "En caso de Workers Compensation. Acord 130.",
+            "En caso de Workers Compensation. 3 años de pérdidas.",
+            "En caso de Workers Compensation. No aceptan financiamientos.",
+            "En caso de Workers Compensation. Supplemental para trucking"
+        ],
+        "binderRequirements": [
+            "Aplicaciones firmadas.",
+            "MVRs de todos los drivers.",
+            "Diligent Effort for TX firmada si es con United Specialty.",
+            "Copia firmada del finance agreement.",
+            "Es necesario pago del DP por adelantado.",
+            "Aplicación para solicitud de filings del cargo."
+        ],
+        "endorsements": [],
+        "generals": [
+            "Con menos de 3 años en el negocio el Cargo Máximo que hacen es de $100k y el premium mínimo de $2,500.",
+            "Si un riesgo buscando MTC tiene 3 o más años en el negocio y con un historial de pérdidas limpio, el premium mínimo será $1,250 y una cobertura máxima de $ 250,000.",
+            "Drivers con varias violaciones serán declinados.",
+            "No aceptan Auto Haulers en ningún estado.",
+            "El tiempo de respuesta a los sometimientos es de entre 24 y 48 horas.",
+            "Tienen opciones propias de financiamiento pero se puede utilizar First Insurance Funding.",
+            "Son muy demorados para responder.",
+            "Workers class code: Trucking -Transportation - 7219; Towing Operations - 7228; Amazon Delivery Partners - 7231; Package Delivery -7231; Parcel Delivery -7231; Medical Transportation - 7332; Moving and Storage - 8293; Furniture Delivery -8293; Sand and Gravel - 8232; Cement Trucks - 7228; Refuse Hauling - 9403; Livestock Hauling - 7219; Gas and Oil Dealers - 8350.",
+            "NAIC/SIC Trucking: 484110: General Freight Trucking, Local (4212: Local trucking, without storage); 484121: General Freight Trucking, Long-Distance, Truckload (4213: Trucking, except local).",
+            "Online rater Workers comp: http://www.rater.coverageloop.com/Account/Login"
+        ]
+    },
+    "insurers": [
+        {
+            "name": "State Nat",
+            "rating": "A (Excellent)",
+            "accessStates": [{"name": "California (CA)"}],
+            "coverages": [{"name": "Workers Compensation (WC)"}],
+            "guidelines": {
+                "businessExperience": ["Mínimo 2 años en el negocio para CA."],
+                "commodities": [],
+                "operationRadius": [],
+                "vehicles": [],
+                "drivers": [],
+                "operationTypes": ["Local", "Intermediate", "Long Haul"],
+                "bor": [],
+                "additionalAuthorities": [],
+                "others": [
+                    "Premium mínimo será 10K. Y el Payroll mínimo será de $55K a $75K.",
+                    "También pueden hacer workers comp para otro tipo de trabajos que no sean truckeros."
+                ]
+            }
+        },
+        {
+            "name": "AIG",
+            "rating": "B (Good)",
+            "accessStates": [{"name": "California (CA)"}],
+            "coverages": [{"name": "Workers Compensation (WC)"}],
+            "guidelines": {
+                "businessExperience": ["Mínimo 2 años en el negocio para CA."],
+                "commodities": [],
+                "operationRadius": [],
+                "vehicles": [],
+                "drivers": [],
+                "operationTypes": ["Local", "Intermediate", "Long Haul"],
+                "bor": [],
+                "additionalAuthorities": [],
+                "others": [
+                    "Premium mínimo será 10K. Y el Payroll mínimo será de $55K a $75K.",
+                    "También pueden hacer workers comp para otro tipo de trabajos que no sean truckeros."
+                ]
+            }
+        },
+        {
+            "name": "Falls Lake",
+            "rating": "A- (Excellent)",
+            "accessStates": [{"name": "California (CA)"}],
+            "coverages": [{"name": "Workers Compensation (WC)"}],
+            "guidelines": {
+                "businessExperience": ["Mínimo 2 años en el negocio para CA."],
+                "commodities": [],
+                "operationRadius": [],
+                "vehicles": [],
+                "drivers": [],
+                "operationTypes": ["Local", "Intermediate", "Long Haul"],
+                "bor": [],
+                "additionalAuthorities": [],
+                "others": [
+                    "Premium mínimo será 10K. Y el Payroll mínimo será de $55K a $75K.",
+                    "También pueden hacer workers comp para otro tipo de trabajos que no sean truckeros."
+                ]
+            }
+        },
+        {
+            "name": "Clearsprint",
+            "rating": "A- (Excellent)",
+            "accessStates": [{"name": "Todos los estados de USA"}],
+            "coverages": [{"name": "Workers Compensation (WC)"}],
+            "guidelines": {
+                "businessExperience": [
+                    "Mínimo 2 años en el negocio para CA.",
+                    "Pueden tomar nuevos negocios."
+                ],
+                "commodities": [],
+                "operationRadius": [],
+                "vehicles": [],
+                "drivers": [],
+                "operationTypes": ["Local", "Intermediate", "Long Haul"],
+                "bor": [],
+                "additionalAuthorities": [],
+                "others": [
+                    "Premium mínimo será 10K. Y el Payroll mínimo será de $55K a $75K.",
+                    "También pueden hacer workers comp para otro tipo de trabajos que no sean truckeros."
+                ]
+            }
+        },
+        {
+            "name": "United Wisconsin A",
+            "rating": "A (Excellent)",
+            "accessStates": [{"name": "Todos los estados de USA"}],
+            "coverages": [{"name": "Workers Compensation (WC)"}],
+            "guidelines": {
+                "businessExperience": [
+                    "Mínimo 2 años en el negocio para CA.",
+                    "Pueden tomar nuevos negocios."
+                ],
+                "commodities": [],
+                "operationRadius": [],
+                "vehicles": [],
+                "drivers": [],
+                "operationTypes": ["Local", "Intermediate", "Long Haul"],
+                "bor": [],
+                "additionalAuthorities": [],
+                "others": [
+                    "Premium mínimo será 10K. Y el Payroll mínimo será de $55K a $75K.",
+                    "También pueden hacer workers comp para otro tipo de trabajos que no sean truckeros."
+                ]
+            }
+        },
+        {
+            "name": "State National A",
+            "rating": "A (Excellent)",
+            "accessStates": [{"name": "Todos los estados de USA"}],
+            "coverages": [{"name": "Workers Compensation (WC)"}],
+            "guidelines": {
+                "businessExperience": [
+                    "Mínimo 2 años en el negocio para CA.",
+                    "Pueden tomar nuevos negocios."
+                ],
+                "commodities": [],
+                "operationRadius": [],
+                "vehicles": [],
+                "drivers": [],
+                "operationTypes": ["Local", "Intermediate", "Long Haul"],
+                "bor": [],
+                "additionalAuthorities": [],
+                "others": [
+                    "Premium mínimo será 10K. Y el Payroll mínimo será de $55K a $75K.",
+                    "También pueden hacer workers comp para otro tipo de trabajos que no sean truckeros."
+                ]
+            }
+        },
+        {
+            "name": "Empire Underwriters",
+            "rating": "",
+            "accessStates": [{"name": "Arizona (AZ)"}],
+            "coverages": [{"name": "Workers Compensation (WC)"}],
+            "guidelines": {
+                "businessExperience": [],
+                "commodities": [],
+                "operationRadius": [],
+                "vehicles": [],
+                "drivers": [],
+                "operationTypes": [],
+                "bor": [],
+                "additionalAuthorities": [],
+                "others": [
+                    "Si es la primera vez con Workers Comp el premium mínimo será 25K.",
+                    "Si tiene un año previo con cobertura el premium mínimo será 10K."
+                ]
+            }
+        },
+        {
+            "name": "Empire Underwriters",
+            "rating": "",
+            "accessStates": [{"name": "Nevada (NV)"}],
+            "coverages": [{"name": "Workers Compensation (WC)"}],
+            "guidelines": {
+                "businessExperience": ["Pueden tomar New Ventures."],
+                "commodities": [],
+                "operationRadius": [],
+                "vehicles": [],
+                "drivers": [],
+                "operationTypes": [],
+                "bor": [],
+                "additionalAuthorities": [],
+                "others": ["Enviar el acord 130."]
+            }
+        },
+        {
+            "name": "Empire Underwriters",
+            "rating": "",
+            "accessStates": [{"name": "Colorado (CO)"}],
+            "coverages": [{"name": "Workers Compensation (WC)"}],
+            "guidelines": {
+                "businessExperience": ["Pueden tomar New Ventures."],
+                "commodities": [],
+                "operationRadius": [],
+                "vehicles": [],
+                "drivers": [],
+                "operationTypes": [],
+                "bor": [],
+                "additionalAuthorities": [],
+                "others": ["Enviar el acord 130."]
+            }
+        },
+        {
+            "name": "Empire Underwriters",
+            "rating": "",
+            "accessStates": [{"name": "Florida (FL)"}],
+            "coverages": [{"name": "Workers Compensation (WC)"}],
+            "guidelines": {
+                "businessExperience": ["Pueden tomar New Ventures."],
+                "commodities": [],
+                "operationRadius": [],
+                "vehicles": [],
+                "drivers": [],
+                "operationTypes": [],
+                "bor": [],
+                "additionalAuthorities": [],
+                "others": ["Enviar el acord 130."]
+            }
+        },
+        {
+            "name": "Empire Underwriters",
+            "rating": "",
+            "accessStates": [{"name": "North Carolina (NC)"}],
+            "coverages": [{"name": "Workers Compensation (WC)"}],
+            "guidelines": {
+                "businessExperience": [],
+                "commodities": [],
+                "operationRadius": [],
+                "vehicles": [],
+                "drivers": [],
+                "operationTypes": [],
+                "bor": [],
+                "additionalAuthorities": [],
+                "others": ["Enviar el acord 130."]
+            }
+        }
     ]
-  },
-  "aseguradoras": [
-    {
-      "nombre": "State Nat",
-      "rating": "A (Excellent)",
-      "estados_de_acceso": ["California (CA)"],
-      "coberturas": ["Workers Compensation (WC)"],
-      "guidelines": {
-        "experiencia_de_negocio": ["Mínimo 2 años en el negocio para CA."],
-        "mercancias": [],
-        "radio_de_operacion": [],
-        "vehiculos": [],
-        "conductores": [],
-        "tipos_de_operacion": ["Local", "Intermediate", "Long Haul"],
-        "bor": [],
-        "autoridades_adicionales": [],
-        "otros": [
-          "Premium mínimo será 10K. Y el Payroll mínimo será de $55K a $75K.",
-          "También pueden hacer workers comp para otro tipo de trabajos que no sean truckeros."
-        ]
-      }
-    },
-    {
-      "nombre": "AIG",
-      "rating": "B (Good)",
-      "estados_de_acceso": ["California (CA)"],
-      "coberturas": ["Workers Compensation (WC)"],
-      "guidelines": {
-        "experiencia_de_negocio": ["Mínimo 2 años en el negocio para CA."],
-        "mercancias": [],
-        "radio_de_operacion": [],
-        "vehiculos": [],
-        "conductores": [],
-        "tipos_de_operacion": ["Local", "Intermediate", "Long Haul"],
-        "bor": [],
-        "autoridades_adicionales": [],
-        "otros": [
-          "Premium mínimo será 10K. Y el Payroll mínimo será de $55K a $75K.",
-          "También pueden hacer workers comp para otro tipo de trabajos que no sean truckeros."
-        ]
-      }
-    },
-    {
-      "nombre": "Falls Lake",
-      "rating": "A- (Excellent)",
-      "estados_de_acceso": ["California (CA)"],
-      "coberturas": ["Workers Compensation (WC)"],
-      "guidelines": {
-        "experiencia_de_negocio": ["Mínimo 2 años en el negocio para CA."],
-        "mercancias": [],
-        "radio_de_operacion": [],
-        "vehiculos": [],
-        "conductores": [],
-        "tipos_de_operacion": ["Local", "Intermediate", "Long Haul"],
-        "bor": [],
-        "autoridades_adicionales": [],
-        "otros": [
-          "Premium mínimo será 10K. Y el Payroll mínimo será de $55K a $75K.",
-          "También pueden hacer workers comp para otro tipo de trabajos que no sean truckeros."
-        ]
-      }
-    },
-    {
-      "nombre": "Clearsprint",
-      "rating": "A- (Excellent)",
-      "estados_de_acceso": ["Todos los estados de USA"],
-      "coberturas": ["Workers Compensation (WC)"],
-      "guidelines": {
-        "experiencia_de_negocio": [
-          "Mínimo 2 años en el negocio para CA.",
-          "Pueden tomar nuevos negocios."
-        ],
-        "mercancias": [],
-        "radio_de_operacion": [],
-        "vehiculos": [],
-        "conductores": [],
-        "tipos_de_operacion": ["Local", "Intermediate", "Long Haul"],
-        "bor": [],
-        "autoridades_adicionales": [],
-        "otros": [
-          "Premium mínimo será 10K. Y el Payroll mínimo será de $55K a $75K.",
-          "También pueden hacer workers comp para otro tipo de trabajos que no sean truckeros."
-        ]
-      }
-    },
-    {
-      "nombre": "United Wisconsin A",
-      "rating": "A (Excellent)",
-      "estados_de_acceso": ["Todos los estados de USA"],
-      "coberturas": ["Workers Compensation (WC)"],
-      "guidelines": {
-        "experiencia_de_negocio": [
-          "Mínimo 2 años en el negocio para CA.",
-          "Pueden tomar nuevos negocios."
-        ],
-        "mercancias": [],
-        "radio_de_operacion": [],
-        "vehiculos": [],
-        "conductores": [],
-        "tipos_de_operacion": ["Local", "Intermediate", "Long Haul"],
-        "bor": [],
-        "autoridades_adicionales": [],
-        "otros": [
-          "Premium mínimo será 10K. Y el Payroll mínimo será de $55K a $75K.",
-          "También pueden hacer workers comp para otro tipo de trabajos que no sean truckeros."
-        ]
-      }
-    },
-    {
-      "nombre": "State National A",
-      "rating": "A (Excellent)",
-      "estados_de_acceso": ["Todos los estados de USA"],
-      "coberturas": ["Workers Compensation (WC)"],
-      "guidelines": {
-        "experiencia_de_negocio": [
-          "Mínimo 2 años en el negocio para CA.",
-          "Pueden tomar nuevos negocios."
-        ],
-        "mercancias": [],
-        "radio_de_operacion": [],
-        "vehiculos": [],
-        "conductores": [],
-        "tipos_de_operacion": ["Local", "Intermediate", "Long Haul"],
-        "bor": [],
-        "autoridades_adicionales": [],
-        "otros": [
-          "Premium mínimo será 10K. Y el Payroll mínimo será de $55K a $75K.",
-          "También pueden hacer workers comp para otro tipo de trabajos que no sean truckeros."
-        ]
-      }
-    },
-    {
-      "nombre": "Empire Underwriters",
-      "rating": "",
-      "estados_de_acceso": ["Arizona (AZ)"],
-      "coberturas": ["Workers Compensation (WC)"],
-      "guidelines": {
-        "experiencia_de_negocio": [],
-        "mercancias": [],
-        "radio_de_operacion": [],
-        "vehiculos": [],
-        "conductores": [],
-        "tipos_de_operacion": [],
-        "bor": [],
-        "autoridades_adicionales": [],
-        "otros": [
-          "Si es la primera vez con Workers Comp el premium mínimo será 25K.",
-          "Si tiene un año previo con cobertura el premium mínimo será 10K."
-        ]
-      }
-    },
-    {
-      "nombre": "Empire Underwriters",
-      "rating": "",
-      "estados_de_acceso": ["Nevada (NV)"],
-      "coberturas": ["Workers Compensation (WC)"],
-      "guidelines": {
-        "experiencia_de_negocio": ["Pueden tomar New Ventures."],
-        "mercancias": [],
-        "radio_de_operacion": [],
-        "vehiculos": [],
-        "conductores": [],
-        "tipos_de_operacion": [],
-        "bor": [],
-        "autoridades_adicionales": [],
-        "otros": ["Enviar el acord 130."]
-      }
-    },
-    {
-      "nombre": "Empire Underwriters",
-      "rating": "",
-      "estados_de_acceso": ["Colorado (CO)"],
-      "coberturas": ["Workers Compensation (WC)"],
-      "guidelines": {
-        "experiencia_de_negocio": ["Pueden tomar New Ventures."],
-        "mercancias": [],
-        "radio_de_operacion": [],
-        "vehiculos": [],
-        "conductores": [],
-        "tipos_de_operacion": [],
-        "bor": [],
-        "autoridades_adicionales": [],
-        "otros": ["Enviar el acord 130."]
-      }
-    },
-    {
-      "nombre": "Empire Underwriters",
-      "rating": "",
-      "estados_de_acceso": ["Florida (FL)"],
-      "coberturas": ["Workers Compensation (WC)"],
-      "guidelines": {
-        "experiencia_de_negocio": ["Pueden tomar New Ventures."],
-        "mercancias": [],
-        "radio_de_operacion": [],
-        "vehiculos": [],
-        "conductores": [],
-        "tipos_de_operacion": [],
-        "bor": [],
-        "autoridades_adicionales": [],
-        "otros": ["Enviar el acord 130."]
-      }
-    },
-    {
-      "nombre": "Empire Underwriters",
-      "rating": "",
-      "estados_de_acceso": ["North Carolina (NC)"],
-      "coberturas": ["Workers Compensation (WC)"],
-      "guidelines": {
-        "experiencia_de_negocio": [],
-        "mercancias": [],
-        "radio_de_operacion": [],
-        "vehiculos": [],
-        "conductores": [],
-        "tipos_de_operacion": [],
-        "bor": [],
-        "autoridades_adicionales": [],
-        "otros": ["Enviar el acord 130."]
-      }
-    }
-  ]
 }

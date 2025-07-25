@@ -1,0 +1,779 @@
+{
+  "mga": "AmWINS",
+  "generales": {
+    "opciones_para_cotizar": [
+      "Northland (GEICO Texas Mutual Insurance Company), rate A++ (Superior).",
+      "IAT Specialty (Occidental/Wilshire), rate A- (Excellent).",
+      "Canal, rate A- (Excellent).",
+      "Nico, rate A++ (Superior).",
+      "Parkwood RRG, rate RRG (Non-rated).",
+      "Palomar Specialty, rate A (Excellent).",
+      "Canopius, rate (Non-admitted).",
+      "National Indemnity Company, rate A++ (Superior).",
+      "Berkley Prime Small Business, rate A+ (A.M. Best Rated).",
+      "Nirvana, rate A- (Excellent).",
+      "Crum & Foster, rate A (Excellent).",
+      "Cannabis Transportation."
+    ],
+    "coberturas_adicionales": [
+      {
+        "nombre": "Excess/Umbrella y General Liability (GL)",
+        "requisitos": [
+          "Accord 125 y 126 para GL",
+          "Accord 125 y 131 para Umbrella",
+          "Folleto de presentación de la compañía",
+          "Umbrella Supplement Truckers"
+        ]
+      },
+      {
+        "nombre": "Workers Comp",
+        "requisitos": [
+          "Trucking supplemental (Workers comp)",
+          "Acord 130",
+          "3Y Loss Runs (No NV)",
+          "E-Mod Worksheet"
+        ]
+      },
+      {
+        "nombre": "Pollution",
+        "requisitos": [
+          "compañía: ACE Westchester",
+          "aplicación: Environmental Energy App"
+        ]
+      },
+      {
+        "nombre": "Occupational Accident Contact",
+        "requisitos": [
+          "Minimum of 6 drivers - NO CA"
+        ]
+      }
+    ],
+    "requisitos_generales": [
+      "Loss runs actualizados de los últimos 3 años",
+      "MVRs",
+      "Últimos 4 reportes IFTA (si aplica)",
+      "Aplicativo supplemental completo",
+      "Lista completa de vehículos y drivers, incluyendo DOH y años de experiencia",
+      "App FINO Services",
+      "Additional Drivers form",
+      "Additional Vehicles form",
+      "Formato obligatorio para activaciones con CANAL",
+      "App Supplemental New Ventures",
+      "App Sup Monoline PD&MTC",
+      "Recuento histórico de unidades, kilometraje e ingresos de 3 años, así como las proyecciones"
+    ],
+    "generalidades": [
+      "Tienen mercados (Great Divide Ins Co y Nautilus Ins Co) para Waste Haulers (Basura) en todos los estados menos en Distrito de Columbia (DC), Hawai (HI), Maryland (MD), Virginia (VA) y New Jersey (NJ)",
+      "El minimum premium es de $15K; pueden hacer AL (incluyendo pollution), APhD, GL y Umbrella",
+      "Pueden hacer monoline Pollution; se debe llenar esta aplicación",
+      "Si se necesitan Loss run, se puede solicitar a correo",
+      "Tienen planes de pago disponibles según el mercado",
+      "Es necesario pago del DP por adelantado en la mayoría de los mercados",
+      "Para cuentas en FL o ciudades cerca de Miami, operaciones Dump Truck (Sand and Gravel) o local haul no son aceptadas",
+      "Aceptan General Freight",
+      "No aceptan riesgos multiestatales",
+      "FL y LA requieren operaciones interestatales y NO ALERTAS CAB para ser consideradas",
+      "TX requiere que no muestre alertas en CAB",
+      "Solo tienen mercado para Household Goods Intrastate"
+    ]
+  },
+  "aseguradoras": [
+    {
+      "nombre": "Northland (GEICO Texas Mutual Insurance Company)",
+      "rating": "A++ (Superior)",
+      "estados_de_acceso": [
+        "Arkansas (AR)",
+        "Arizona (AZ)",
+        "Colorado (CO)",
+        "Iowa (IA)",
+        "Idaho (ID)",
+        "Illinois (IL)",
+        "Indiana (IN)",
+        "Kansas (KS)",
+        "Kentucky (KY)",
+        "Michigan (MI)",
+        "Minnesota (MN)",
+        "Montana (MT)",
+        "North Carolina (NC)",
+        "North Dakota (ND)",
+        "Nebraska (NE)",
+        "New Mexico (NM)",
+        "Nevada (NV)",
+        "Ohio (OH)",
+        "Oklahoma (OK)",
+        "Oregon (OR)",
+        "Pennsylvania (PA)",
+        "South Carolina (SC)",
+        "South Dakota (SD)",
+        "Tennessee (TN)",
+        "Texas (TX)",
+        "Utah (UT)",
+        "Virginia (VA)",
+        "Washington (WA)",
+        "Wisconsin (WI)",
+        "West Virginia (WV)",
+        "Wyoming (WY)",
+        "Georgia (GA)",
+        "Florida (FL)"
+      ],
+      "coberturas": [
+        "AL (Autoliability)",
+        "PD (Physical Damage)",
+        "MTC (Cargo)",
+        "GL (General Liability)"
+      ],
+      "guidelines": {
+        "experiencia_de_negocio": [
+          "Mínimo 3 años de operación",
+          "Preferiblemente 6+ años en TX",
+          "En OK mínimo 2 años de operación",
+          "No aceptan new ventures en TX (requerimiento: >6 años de negocio y 3 años de cobertura continua sin lapsos)"
+        ],
+        "mercancias": [
+          "No aceptan hotshots ni debris",
+          "No se aceptan tipos de carga: arena y grava, ganado, materiales peligrosos (hazmat), casas móviles"
+        ],
+        "radio_de_operacion": [],
+        "vehiculos": [
+          "Para negocios con 3 años: vehículos y trailers no pueden tener más de 8 años",
+          "Para negocios con 6 años: sin restricción en edad de vehículos y trailers",
+          "Solo 1 unidad para nuevos negocios en FL",
+          "Dump Trucks requieren 3 años en negocio (6+ años en TX) en OK, NM y AR sin pérdidas ni lapsos en los últimos 36 meses",
+          "Flotas de 1-10 unidades pueden activar pólizas in house"
+        ],
+        "conductores": [
+          "Drivers de Dump Truck deben tener al menos 25 años",
+          "Licencia clase B aceptable para Dump Truck drivers",
+          "Propietario único conductor en FL requiere ≥6 años de experiencia CDL y ≥35 años de edad",
+          "No se aceptan accidentes ni suspensiones; MVR limpio de los últimos 3 años"
+        ],
+        "tipos_de_operacion": [
+          "Activación in house disponible para 1-10 unidades",
+          "Paquete completo de AL/PD/MTC y NTL/PD",
+          "Dump Truck operations con requisitos de experiencia y pérdidas",
+          "Nuevos negocios en FL con criterios específicos"
+        ],
+        "bor": [],
+        "autoridades_adicionales": [
+          "In-house binding authority"
+        ],
+        "otros": [
+          "Planes de pago: 25% Down Payment y 9 pagos mensuales sin interés",
+          "12% de comisión para cuentas no flota o new ventures (no disponible en TX)"
+        ]
+      }
+    },
+    {
+      "nombre": "IAT Specialty (Occidental/Wilshire)",
+      "rating": "A- (Excellent)",
+      "estados_de_acceso": [
+        "Arkansas (AR)",
+        "Illinois (IL)",
+        "North Carolina (NC)",
+        "Nebraska (NE)",
+        "Oklahoma (OK)",
+        "South Carolina (SC)",
+        "Tennessee (TN)",
+        "Texas (TX)",
+        "Virginia (VA)",
+        "Pennsylvania (PA)",
+        "Louisiana (LA)",
+        "Michigan (MI)",
+        "New Mexico (NM)",
+        "Iowa (IA)",
+        "Indiana (IN)",
+        "Missouri (MO)",
+        "Ohio (OH)",
+        "Wisconsin (WI)",
+        "Arizona (AZ)",
+        "Georgia (GA)",
+        "Minnesota (MN)",
+        "Montana (MT)",
+        "North Dakota (ND)",
+        "Oregon (OR)",
+        "South Dakota (SD)",
+        "Washington (WA)"
+      ],
+      "coberturas": [
+        "Ver guidelines"
+      ],
+      "guidelines": {
+        "experiencia_de_negocio": [
+          "No aceptan nuevos negocios",
+          "Deben tener mínimo 3 años en el negocio (pueden tomar con 2 años pero deben estar muy limpios sin alertas, violaciones o losses)"
+        ],
+        "mercancias": [
+          "No aceptan ningún riesgo de transporte público",
+          "No aceptan exposiciones de Oilfield"
+        ],
+        "radio_de_operacion": [],
+        "vehiculos": [
+          "No aceptan dump operations (pueden considerar solamente Belly Dumps con 5 años o más de operación)",
+          "No aceptan straight trucks, dually trucks, hotshots, business auto; solamente aceptarán tractor/trailer combinations",
+          "Las Unds no deben tener más de 17 años",
+          "Para negocios en Louisiana debe ser tractor/remolque y debe tener más de 3 años en el negocio con loss runs verificables"
+        ],
+        "conductores": [
+          "Para cobertura Non-Trucking/Phys Dam en paquete pueden tomar nuevos negocios si el driver tiene 3 años de experiencia",
+          "Hacen Team Driving, pero el negocio debe tener 2 o más años"
+        ],
+        "tipos_de_operacion": [
+          "Aceptan cuentas de cualquier número de unidades (fleets or non fleets)",
+          "Para cuentas de fleet 11+, contactarlos para mayor claridad en los requisitos en la submission"
+        ],
+        "bor": [
+          "Para los BOR se debe enviar una carta con 10 días hábiles de anticipación con el letterhead del asegurado, identificando coberturas; debe indicar agencia y MGA; dirigida a IAT Insurance Group junto con una sumisión completa; no son aceptados para pólizas con movimiento a medio término"
+        ],
+        "autoridades_adicionales": [
+          "In - house binding authority"
+        ],
+        "otros": []
+      }
+    },
+    {
+      "nombre": "Canal",
+      "rating": "A- (Excellent)",
+      "estados_de_acceso": [
+        "Todos los Estados excepto Arkansas (AK)",
+        "Florida (FL)",
+        "Hawai (HI)",
+        "Luisiana (LA)",
+        "Massachusetts (MA)",
+        "Nevada (NV)",
+        "New York (NY)"
+      ],
+      "coberturas": [
+        "Ver guidelines"
+      ],
+      "guidelines": {
+        "experiencia_de_negocio": [
+          "Pueden tomar nuevos negocios",
+          "Para new ventures requieren la registración de la unidad o bill of sale certificando propiedad",
+          "No aceptan nuevo negocios hauling mobile homes"
+        ],
+        "mercancias": [
+          "Pueden hacer arena y grava, piedras con al menos dos años en el negocio (no cargan basura, landfill, canteras, scrap-metal haulers ni carbón)",
+          "No hacen Public Auto",
+          "No Oilfield",
+          "No hacen Pick ups en el Oilfield",
+          "Riesgos no admisibles/prohibidos: transportistas de automóviles, escombros y basura, operaciones de HotShot, materiales peligrosos, enseres domésticos y casas móviles, ganado"
+        ],
+        "radio_de_operacion": [
+          "New ventures deben viajar más de 500 millas",
+          "Nuevo Venture intermodal en AL, GA, NC, SC, VA y WA con radio de 0-300 millas",
+          "Pueden hacer Long Haul, Local, Intermediate",
+          "Máximo 300 millas"
+        ],
+        "vehiculos": [
+          "Solo Tractor/Trailer para New Venture (hotshot, medianos/grandes aceptables con 2 años de seguro propio)",
+          "Operaciones de Dump aceptables con 2 años en negocio y seguro propio; unidades no deben tener más de 17 años",
+          "Para clientes de 1 año: unidades del 2001 en adelante",
+          "Si hay physical damage, la unidad debe ser del año 2001 o más nueva",
+          "Para Pickups: Dually Type Trucks con Fifth Wheel Hitch, modelo 2010+ y peso ≥1 tonelada; no pickups, no box trucks"
+        ],
+        "conductores": [
+          "Owner debe ser Driver (no auto haulers o dumping)",
+          "Para clientes de 1 año: dueño y cada driver con 2 años de experiencia CDL; no accidentes ni major violations; ≤1 violación menor",
+          "Para Pickups: CDL con ≥2 años de experiencia; no más de dos violaciones menores",
+          "Canal no toma Mexican Drivers",
+          "Owner debe estar listado como conductor para 1er y 2do año de new ventures"
+        ],
+        "tipos_de_operacion": [
+          "Programa TEST Drive disponible para New Ventures primer y segundo año (mileage actual para Liability, Down Payment bajo Direct bill)",
+          "Programa TEST Drive para Box Trucks (incluyendo nuevos negocios)",
+          "Ofrecen paquete NTL con PD",
+          "Intermodal New Venture disponible en AL, GA, NC, SC, VA y WA",
+          "Para new ventures (0-2 años) todos los drivers deben tener licencia del estado base",
+          "Dump Truck New Ventures: owner-driver con radio >500 millas, sin pérdidas, unidad 2001+",
+          "Pueden aceptar Box Truck luego de 2 años de experiencia"
+        ],
+        "bor": [
+          "Enviar carta (5 días hábiles antes, en letterhead del asegurado) identificando coberturas y póliza, indicando agencia y MGA, dirigida a Canal Insurance Co con sumisión completa; no para mid-term; no más de un contra-BOR",
+          "Canal Procedure - 5 días de cortesía; agente incumbente puede rescindir; detalles: letterhead, fecha, número de póliza, líneas de cobertura, nombres de agentes, fecha efectiva, firma con título; sólo una rescisión; no mid-term; cero años no obtiene rescisión"
+        ],
+        "autoridades_adicionales": [
+          "In-house binding authority"
+        ],
+        "otros": [
+          "Planes de pago disponibles",
+          "Para la mayoría de los mercados con >2 unidades se requiere autorización: aplicación completada, últimos 4 reportes IFTA, últimos 3 años de loss runs, listas de vehículos y conductores con fechas y experiencia, 3 años de historial de unidades/millas/ingresos y proyecciones",
+          "Para fleet 11+, contactarlos para requisitos de submission",
+          "Policy por mínimo $100K"
+        ]
+      }
+    },
+    {
+      "nombre": "Nico",
+      "rating": "A++ (Superior)",
+      "estados_de_acceso": [
+        "Todos los estados excepto Florida (FL), Luisiana (LA), Michigan (MI), New York (NY), Massachusetts (MA), New Jersey (NJ)"
+      ],
+      "coberturas": [],
+      "guidelines": {
+        "experiencia_de_negocio": [
+          "Aceptan New Ventures (todas las clases de negocios)"
+        ],
+        "mercancias": [
+          "Puede hacer Auto haulers",
+          "Puede hacer mixers",
+          "Puede tomar Recycle Metal",
+          "Pueden tomar riesgos que carguen Diesel",
+          "Aceptan UBER, Lyft, DoorDash, Uber Eats y otras aplicaciones",
+          "Aceptan mobile homes en WI para nuevos negocios con 1 o 2 años",
+          "Tiene mercados para pollution",
+          "Puede hacer garbage siempre y cuando no tenga exposición al landfill"
+        ],
+        "radio_de_operacion": [],
+        "vehiculos": [
+          "Para Grúas requieren saber si es: Flatbed, Roll back, Hook & Chain o Tilt-bed; además si hace Repos y en qué %",
+          "Para clientes de 1 año: unidades del 2001 en adelante",
+          "Si hay physical damage, la unidad debe ser del año 2001 o más nueva",
+          "Para la mayoría de los mercados con >2 unidades se requiere autorización: aplicación completada, últimos 4 reportes IFTA, últimos 3 años de loss runs, listas de vehículos y conductores con fechas y experiencia, 3 años de historial de unidades/millas/ingresos y proyecciones"
+        ],
+        "conductores": [
+          "Rechaza dueños de negocio sin experiencia y con menos de 21 años",
+          "Pueden considerar drivers con 79 años (puede ser costoso)",
+          "Si el driver tiene licencia de diferente estado, pueden indicar pero requieren prueba de licencia TX y registro TX para quote formal",
+          "Si es un solo driver sin licencia TX, enviarán formal quote cuando provea que cambiará a licencia TX en 30 días",
+          "Pueden considerar drivers con menos de 2 años de experiencia (sobrecargo alto, caso por caso)",
+          "Pueden considerar drivers Mexicanos (sobrecargo alto, caso por caso, ≤50% del total)",
+          "Pueden considerar drivers con licencia fuera del estado base (deben cambiarla en 30 días)",
+          "El owner debe estar listado como conductor para 1er y 2do año de new ventures"
+        ],
+        "tipos_de_operacion": [
+          "Aceptan Dumping Operations de todo tipo",
+          "Declina operaciones de Household Good Movers que requieran filings federales",
+          "Negocios de arena y grava en Houston: alrededor de 16K por unidad"
+        ],
+        "bor": [
+          "Para los BORs con Amwins se debe enviar una carta firmada con el membrete del asegurado"
+        ],
+        "autoridades_adicionales": [],
+        "otros": [
+          "Cuentas de cualquier tamaño, incluyendo public auto",
+          "NO HACE blanket additional insurance",
+          "Estimado para nuevo negocio arena y grava en ciudades principales: 500,000 Liability $20,000 Tractor",
+          "Estimados para negocios de arena y grava en dump trucks con experiencia: 500,000 Liability $11k–$12k",
+          "Sólo NICO empieza en 20K para negocios de arena y grava",
+          "Si NICO es la única opción y hay quote formal de BHHC (Berkshire) o ya está asegurado con ellos, NICO no lo cotiza",
+          "Son competitivos para Pickups, Arena y Grava; drivers deben conseguir licencia del estado base en máximo 30 días",
+          "Pueden aceptar FA con 15% de Down Payment",
+          "Aplicación Fino y mínimo 3 años de Loss Runs"
+        ]
+      }
+    },
+    {
+      "nombre": "Parkwood RRG",
+      "rating": "RRG (Non-rated)",
+      "estados_de_acceso": [
+        "Alabama (AL)",
+        "Arkansas (AR)",
+        "Arizona (AZ)",
+        "California (CA)",
+        "Colorado (CO)",
+        "Georgia (GA)",
+        "Illinois (IL)",
+        "Mississippi (MS)",
+        "North Carolina (NC)",
+        "New Mexico (NM)",
+        "Nevada (NV)",
+        "Oklahoma (OK)",
+        "Texas (TX)",
+        "Virginia (VA)",
+        "Iowa (IA)",
+        "Indiana (IN)",
+        "Kansas (KS)",
+        "Kentucky (KY)",
+        "Louisiana (LA)",
+        "Missouri (MO)",
+        "Ohio (OH)",
+        "Oregon (OR)",
+        "Washington (WA)",
+        "Utah (UT)",
+        "West Virginia (WV)"
+      ],
+      "coberturas": [
+        "Ver guidelines"
+      ],
+      "guidelines": {
+        "experiencia_de_negocio": [
+          "New Ventures de 0-36 months"
+        ],
+        "mercancias": [
+          "Reefer Goods",
+          "Dry Van",
+          "Flatbed Freight",
+          "No aceptan Auto Haulers – New, Usado y/o Scrap",
+          "No aceptan Hot Shot Operations (incl. Pickup Trucks)",
+          "No aceptan Household Goods Mover",
+          "No aceptan Mobile Home Transporters",
+          "No aceptan Livestock Haulers",
+          "No aceptan Construction Debris",
+          "No aceptan Trash Haulers",
+          "No aceptan Sand/Gravel, Ready Mix, Frac Sand, Hay, Logs, Pulpwood",
+          "No aceptan Hazardous Material Haulers",
+          "No aceptan Oversize/Overweight loads requiring Escorts",
+          "No aceptan Wreckers, Towing Operations including Repossession"
+        ],
+        "radio_de_operacion": [],
+        "vehiculos": [
+          "Negocios con máximo 5 power units",
+          "Power Unit de 15 años o más nuevo (16-20 años – refer)"
+        ],
+        "conductores": [
+          "Drivers con mínimo 2 años completos con Class A CDL",
+          "Minimum driver age 23-65 (66-70 submit)"
+        ],
+        "tipos_de_operacion": [
+          "Long Haul",
+          "Owner Operators",
+          "For Hire"
+        ],
+        "bor": [],
+        "autoridades_adicionales": [],
+        "otros": []
+      }
+    },
+    {
+      "nombre": "Palomar Specialty",
+      "rating": "A (Excellent)",
+      "estados_de_acceso": [
+        "Alabama (AL)",
+        "Arkansas (AR)",
+        "Arizona (AZ)",
+        "California (CA)",
+        "Colorado (CO)",
+        "Connecticut (CT)",
+        "Delaware (DE)",
+        "Florida (FL)",
+        "Georgia (GA)",
+        "Illinois (IL)",
+        "Indiana (IN)",
+        "Kansas (KS)",
+        "Louisiana (LA)",
+        "Maryland (MD)",
+        "Minnesota (MN)",
+        "Missouri (MO)",
+        "Mississippi (MS)",
+        "North Carolina (NC)",
+        "New Mexico (NM)",
+        "Nevada (NV)",
+        "Ohio (OH)",
+        "Oklahoma (OK)",
+        "Oregon (OR)",
+        "Pennsylvania (PA)",
+        "Rhode Island (RI)",
+        "South Carolina (SC)",
+        "Tennessee (TN)",
+        "Texas (TX)",
+        "Utah (UT)",
+        "Virginia (VA)"
+      ],
+      "coberturas": [
+        "PD (Physical Damage)",
+        "MTC (Cargo)"
+      ],
+      "guidelines": {
+        "experiencia_de_negocio": [
+          "Aceptan New Ventures si los drivers tienen experiencia"
+        ],
+        "mercancias": [
+          "Aceptan carga de Amazon (exposiciones residenciales y comerciales)"
+        ],
+        "radio_de_operacion": [],
+        "vehiculos": [
+          "Tractors",
+          "Box Trucks",
+          "Hotshots"
+        ],
+        "conductores": [],
+        "tipos_de_operacion": [
+          "Sólo negocios de 1-10 unidades",
+          "Sólo Non-Fleet (de 1 a 10 unidades)"
+        ],
+        "bor": [],
+        "autoridades_adicionales": [],
+        "otros": [
+          "$250k Max Limit",
+          "Min Prem de $750 con diminishing deductible de $1000"
+        ]
+      }
+    },
+    {
+      "nombre": "Canopius",
+      "rating": "(Non-admitted)",
+      "estados_de_acceso": [
+        "Alabama (AL)",
+        "Arkansas (AR)",
+        "Arizona (AZ)",
+        "California (CA)",
+        "Colorado (CO)",
+        "Delaware (DE)",
+        "Florida (FL)",
+        "Georgia (GA)",
+        "Idaho (ID)",
+        "Maine (ME)",
+        "Minnesota (MN)",
+        "Mississippi (MS)",
+        "Montana (MT)",
+        "North Carolina (NC)",
+        "North Dakota (ND)",
+        "Nebraska (NE)",
+        "New Hampshire (NH)",
+        "New Mexico (NM)",
+        "Nevada (NV)",
+        "Oklahoma (OK)",
+        "Rhode Island (RI)",
+        "South Carolina (SC)",
+        "Tennessee (TN)",
+        "Texas (TX)",
+        "Utah (UT)",
+        "Virginia (VA)",
+        "West Virginia (WV)",
+        "Wyoming (WY)"
+      ],
+      "coberturas": [
+        "APD",
+        "MTC",
+        "GL",
+        "Non Trucking Liability"
+      ],
+      "guidelines": {
+        "experiencia_de_negocio": [
+          "Rates competitivos en negocios con más de 1 año en negocio"
+        ],
+        "mercancias": [
+          "No Auto Hauler",
+          "No Household Movers"
+        ],
+        "radio_de_operacion": [],
+        "vehiculos": [
+          "Power Unit del año modelo 2000 o más nuevo"
+        ],
+        "conductores": [],
+        "tipos_de_operacion": [
+          "Monoline APD sólo para Public Auto Risk",
+          "Pueden hacer Non Trucking Liability en todos los estados excepto MI, MO, MT, NY y WV"
+        ],
+        "bor": [],
+        "autoridades_adicionales": [],
+        "otros": [
+          "Pueden hacer General Liability en todos los estados menos IL",
+          "$250k Max Limit",
+          "Para Non Trucking Liability y General Liability se deben cotizar con APD o MTC"
+        ]
+      }
+    },
+    {
+      "nombre": "National Indemnity Company",
+      "rating": "A++ (Superior)",
+      "estados_de_acceso": [
+        "Florida (FL)",
+        "Hawai (HI)",
+        "Louisiana (LA)",
+        "Michigan (MI)",
+        "New York (NY)",
+        "Massachusetts (MA)"
+      ],
+      "coberturas": [
+        "AL",
+        "PD",
+        "MTC"
+      ],
+      "guidelines": {
+        "experiencia_de_negocio": [
+          "Pueden tomar a partir de una unidad o más",
+          "Aceptan nuevos negocios a excepción de TX (debe tener >6 años en el negocio y 3 años de cobertura continua sin lapso)",
+          "Dumping risks requieren >3 años en el negocio (6+ años en TX) sin pérdidas y sin lapsos en los últimos 36 meses"
+        ],
+        "mercancias": [],
+        "radio_de_operacion": [],
+        "vehiculos": [],
+        "conductores": [
+          "Drivers deben tener ≥2 años de experiencia con CDL",
+          "Drivers para dumping deben tener al menos 25 años de edad",
+          "No aceptan drivers internacionales"
+        ],
+        "tipos_de_operacion": [
+          "Dump operations",
+          "Auto público: guarderías, limusinas, lanzaderas y transporte basado en apps (Uber, Lyft, DoorDash, Uber Eats)",
+          "Pueden aceptar más de 11 unidades en todos los estados"
+        ],
+        "bor": [],
+        "autoridades_adicionales": [],
+        "otros": [
+          "Va ser un poco más costoso",
+          "Planes de pago están disponibles",
+          "Cuentas de cualquier tamaño, incluidas las públicas y difíciles de colocar"
+        ]
+      }
+    },
+    {
+      "nombre": "Berkley Prime Small Business",
+      "rating": "A+ (A.M. Best Rated)",
+      "estados_de_acceso": [
+        "Arizona (AZ)",
+        "Arkansas (AR)",
+        "Colorado (CO)",
+        "Georgia (GA)",
+        "Iowa (IA)",
+        "Illinois (IL)",
+        "Indiana (IN)",
+        "Kansas (KS)",
+        "Kentucky (KY)",
+        "Maine (ME)",
+        "Michigan (MI)",
+        "Minnesota (MN)",
+        "Missouri (MO)",
+        "Mississippi (MS)",
+        "Nevada (NV)",
+        "Nebraska (NE)",
+        "Ohio (OH)",
+        "Oklahoma (OK)",
+        "South Carolina (SC)",
+        "Tennessee (TN)",
+        "Utah (UT)",
+        "Wisconsin (WI)",
+        "Texas (TX)",
+        "Oregon (OR)",
+        "North Carolina (NC)",
+        "New Hampshire (NH)",
+        "Florida (FL)",
+        "Louisiana (LA)"
+      ],
+      "coberturas": [
+        "Ver guidelines"
+      ],
+      "guidelines": {
+        "experiencia_de_negocio": [
+          "De 1 a 14 unidades",
+          "Más de 3 años con aseguranza sin lapsos"
+        ],
+        "mercancias": [
+          "Acepta Hazmat pero requiere $5M CSL",
+          "No Hotshots",
+          "No Auto Haulers",
+          "No combustible o propano"
+        ],
+        "radio_de_operacion": [
+          "FL y LA requieren operaciones interestatales y NO CAB ALERTS",
+          "TX requiere NO CAB ALERTS"
+        ],
+        "vehiculos": [
+          "Unidades de 25 años o menos",
+          "No superar 125,000 millas/año"
+        ],
+        "conductores": [
+          "Sin unsafe driver alerts - HOS",
+          "Menos de 2 alertas",
+          "Debe tener DOT# y MC#"
+        ],
+        "tipos_de_operacion": [
+          "No aceptan Midterm Moves",
+          "No aceptan Dump operations"
+        ],
+        "bor": [],
+        "autoridades_adicionales": [],
+        "otros": [
+          "Tienen opciones de Direct Bill",
+          "Se requiere últimos 4 trimestres de IFTA"
+        ]
+      }
+    },
+    {
+      "nombre": "Nirvana",
+      "rating": "A- (Excellent)",
+      "estados_de_acceso": [
+        "Illinois (IL)",
+        "Indiana (IN)",
+        "Michigan (MI)",
+        "Missouri (MO)",
+        "Ohio (OH)"
+      ],
+      "coberturas": [
+        "Ver guidelines"
+      ],
+      "guidelines": {
+        "experiencia_de_negocio": [
+          "Se debe tener experiencia de dos años en el negocio",
+          "De 1 a 9 unidades"
+        ],
+        "mercancias": [],
+        "radio_de_operacion": [],
+        "vehiculos": [],
+        "conductores": [
+          "Drivers deben tener 2 años de experiencia con CDL"
+        ],
+        "tipos_de_operacion": [
+          "Obligatorio usar Telematic y ELD en todas las cuentas",
+          "Local/long haul dry van",
+          "Flatbed",
+          "Reefer",
+          "Non-hazardous tankers",
+          "No auto haulers",
+          "No dump",
+          "No logging",
+          "No livestock",
+          "No waste",
+          "No visitar áreas residenciales"
+        ],
+        "bor": [],
+        "autoridades_adicionales": [],
+        "otros": [
+          "Pueden ofrecer un descuento hasta del 20% si el cliente da acceso a su ELD"
+        ]
+      }
+    },
+    {
+      "nombre": "Crum & Foster",
+      "rating": "A (Excellent)",
+      "estados_de_acceso": [
+        "Iowa (IA)",
+        "Missouri (MO)",
+        "Arkansas (AR)",
+        "Arizona (AZ)",
+        "Texas (TX)",
+        "Alabama (AL)",
+        "Ohio (OH)",
+        "Michigan (MI)",
+        "Illinois (IL)",
+        "Tennessee (TN)",
+        "North Carolina (NC)",
+        "Georgia (GA)"
+      ],
+      "coberturas": [
+        "Ver guidelines"
+      ],
+      "guidelines": {
+        "experiencia_de_negocio": [
+          "Cuentas con 3 años o más con aseguranza previa"
+        ],
+        "mercancias": [],
+        "radio_de_operacion": [],
+        "vehiculos": [
+          "De 1 a 14 unidades"
+        ],
+        "conductores": [],
+        "tipos_de_operacion": [],
+        "bor": [],
+        "autoridades_adicionales": [],
+        "otros": []
+      }
+    },
+    {
+      "nombre": "Cannabis Transportation",
+      "rating": "",
+      "estados_de_acceso": [
+        "Ver guidelines"
+      ],
+      "coberturas": [
+        "Ver guidelines"
+      ],
+      "guidelines": {
+        "link": "https://drive.google.com/file/d/1jUO_erAODOGgTV_aYA_QRXAS5f3zM07z/view"
+      }
+    }
+  ]
+}
+
+

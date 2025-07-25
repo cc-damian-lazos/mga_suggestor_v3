@@ -1,78 +1,80 @@
 {
-  "mga": "Next Wave",
-  "generales": {
-    "estados_de_acceso": [
-      "Solo negocios que operen entre California (CA) y Arizona (AZ)."
-    ],
-    "opciones_para_cotizar": [
-      "Watford Insurance Company, rate A- (Excellent)",
-      "Chubb"
-    ],
-    "coberturas_adicionales": [
-      { "nombre": "Liability", "requisitos": [] },
-      { "nombre": "Cargo", "requisitos": [] }
-    ],
-    "requisitos_cotizacion": [
-      "Para cotizar Specialty Commercial Auto en California y Arizona: Acord 125, 127 & 137. No aceptan nuestra aplicación - para el cargo se requiere el acord 143 Suplemental, si aplica (available on our website) Limousine/Black Car/Airport Transportation.",
-      "3 a 5 de loss runs actualizados y válidos.",
-      "MVRs for all drivers preferred prior to quoting, Enviarlos junto con la cotización."
-    ],
-    "requisitos_binder": [],
-    "endosos": [],
-    "generalidades": []
-  },
-  "aseguradoras": [
-    {
-      "nombre": "Watford Insurance Company",
-      "rating": "A- (Excellent)",
-      "estados_de_acceso": [
-        "California (CA)",
-        "Arizona (AZ)"
-      ],
-      "coberturas": [
-        "Liability"
-      ],
-      "guidelines": {
-        "experiencia_de_negocio": [
-          "Necesitan mínimo 3 años en el negocio."
+    "mga": {
+        "name": "Next Wave"
+    },
+    "details": {
+        "accessStates": [
+            "Solo negocios que operen entre California (CA) y Arizona (AZ)."
         ],
-        "mercancias": [
-          "Cargo a través de Chubb.",
-          "household good movers (mudanzas).",
-          "Metal, Iron, Pipes",
-          "fertilizer soil (Suelo Fertilizado)",
-          "Hazmat Haulers / Landfill Exposure"
+        "quotingOptions": [
+            "Watford Insurance Company, rate A- (Excellent)",
+            "Chubb"
         ],
-        "radio_de_operacion": [
-          "Hasta 300 millas de radio de operación."
+        "additionalCoverages": [
+            { "name": "Liability", "requirements": [] },
+            { "name": "Cargo", "requirements": [] }
         ],
-        "vehiculos": [
-          "Dump Trucks."
+        "quotingRequirements": [
+            "Para cotizar Specialty Commercial Auto en California y Arizona: Acord 125, 127 & 137. No aceptan nuestra aplicación - para el cargo se requiere el acord 143 Suplemental, si aplica (available on our website) Limousine/Black Car/Airport Transportation.",
+            "3 a 5 de loss runs actualizados y válidos.",
+            "MVRs for all drivers preferred prior to quoting, Enviarlos junto con la cotización."
         ],
-        "conductores": [
-          "Los drivers deben tener mínimo 25 años de edad con al menos 2 años de experiencia con licencia clase A.",
-          "No toman Drivers internacionales.",
-          "No toman Conductores muy jóvenes."
-        ],
-        "tipos_de_operacion": [
-          "For hire trucking",
-          "Cement & Ready Mix Operations.",
-          "Long Haul Trucking",
-          "Towing Operations",
-          "Garage risks",
-          "Mono-line Hired & Non-Owned Auto risks",
-          "Auto Haulers"
-        ],
-        "bor": [
-          "Pueden hacer BORs, se debe enviar mínimo con 10 días de anticipación a la renovación. No hacen mid-term BORs, debe ser una carta con el letterhead del asegurado."
-        ],
-        "autoridades_adicionales": [],
-        "otros": [
-          "Se puede incluir el Physical Damage en una cotización con la Liability",
-          "No toman Negocios con lapso en cobertura.",
-          "No toman Partie us uprairon Operations."
-        ]
-      }
-    }
-  ]
+        "binderRequirements": [],
+        "endorsements": [],
+        "generals": []
+    },
+    "insurers": [
+        {
+            "name": "Watford Insurance Company",
+            "rating": "A- (Excellent)",
+            "accessStates": [
+                "California (CA)",
+                "Arizona (AZ)"
+            ],
+            "coverages": [
+                "Liability"
+            ],
+            "guidelines": {
+                "businessExperience": [
+                    "Necesitan mínimo 3 años en el negocio."
+                ],
+                "commodities": [
+                    "Cargo a través de Chubb.",
+                    "household good movers (mudanzas).",
+                    "Metal, Iron, Pipes",
+                    "fertilizer soil (Suelo Fertilizado)",
+                    "Hazmat Haulers / Landfill Exposure"
+                ],
+                "operationRadius": [
+                    "Hasta 300 millas de radio de operación."
+                ],
+                "vehicles": [
+                    "Dump Trucks."
+                ],
+                "drivers": [
+                    "Los drivers deben tener mínimo 25 años de edad con al menos 2 años de experiencia con licencia clase A.",
+                    "No toman Drivers internacionales.",
+                    "No toman Conductores muy jóvenes."
+                ],
+                "operationTypes": [
+                    "For hire trucking",
+                    "Cement & Ready Mix Operations.",
+                    "Long Haul Trucking",
+                    "Towing Operations",
+                    "Garage risks",
+                    "Mono-line Hired & Non-Owned Auto risks",
+                    "Auto Haulers"
+                ],
+                "bor": [
+                    "Pueden hacer BORs, se debe enviar mínimo con 10 días de anticipación a la renovación. No hacen mid-term BORs, debe ser una carta con el letterhead del asegurado."
+                ],
+                "additionalAuthorities": [],
+                "others": [
+                    "Se puede incluir el Physical Damage en una cotización con la Liability",
+                    "No toman Negocios con lapso en cobertura.",
+                    "No toman Partie us uprairon Operations."
+                ]
+            }
+        }
+    ]
 }

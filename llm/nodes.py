@@ -1,7 +1,7 @@
 from llm.model import model
 from llm.db import chroma_db
 from llm.templates.mga_names_list import mga_names_list
-from llm.prompts import mga_question_prompt, mga_name_extraction_prompt
+from llm.prompts import mga_question_prompt, mga_name_extraction_prompt, retrieve_mga_guidelines_prompt
 
 
 def node_extract_mga_name(state):
@@ -12,8 +12,6 @@ def node_extract_mga_name(state):
         question = user_message
     )
     print(f'ESTE ES EL PROMPT PARA EL NOMBRE DE LA MGA: {prompt}')
-    # mga_name_chain = mga_name_extraction_prompt | model #().with_config({'verbose': True})
-    # mga_name = mga_name_chain.invoke({'context': mga_names_list, 'question': user_message})
     mga_name = model.invoke(prompt)
     
     state['mga'] = mga_name.content
@@ -34,12 +32,6 @@ def node_generate_response(state):
     context = state['context']
     chat_history = state.get('messages', [])
     
-    # chain = mga_question_prompt | model #().with_config({'verbose': True})
-    # response = chain.invoke({
-    #     'context': context, 
-    #     'question': user_message, 
-    #     'chat_history': chat_history
-    #     })
     prompt = mga_question_prompt.format(
         context = context,
         question = user_message,
@@ -48,5 +40,32 @@ def node_generate_response(state):
     response = model.invoke(prompt)
     
     chat_history.append(response)
+    state['response'] = response.content
+    return state
+
+def node_retrieving_guidelines(state):
+    user_message = state['question']
+    context = state['context']
+    chat_history = state.get('messages', [])
+
+    prompt = retrieve_mga_guidelines_prompt.format(
+        context = context,
+        question = user_message,
+        chat_history = chat_history
+    )
+    response = model.invoke(prompt)
+    
+    chat_history.append(response)
+    state['response'] = response.content
+    return state 
+
+
+def node_testing_one(state):
+    '''
+    ELIMINAR ESTA FUNCION DE PRUEBA
+    
+    Esta funcion genera un chiste aleatorio.
+    '''
+    response = model.invoke('Cuentame un chiste')
     state['response'] = response.content
     return state

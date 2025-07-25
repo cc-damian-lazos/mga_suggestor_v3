@@ -1,0 +1,249 @@
+{
+  "mga": "RPS",
+  "generales": {
+    "estados_de_acceso": [],
+    "opciones_para_cotizar": [
+      "AIG, rate B (Good)",
+      "Westchester, rate A++ (Superior)",
+      "Freberg Arch, rate A (Excellent)",
+      "Canal, rate A- (Excellent)"
+    ],
+    "coberturas_adicionales": [],
+    "requisitos_cotizacion": [
+      "Acord 125 y 131.",
+      "App FINO Services.",
+      "Additional Drivers form.",
+      "Additional Vehicles form.",
+      "MVRs actualizados.",
+      "Si son nuevos negocios se debe enviar una carta de experiencia.",
+      "Adicionales para Hazmat: New venture Questionnaire Hazmat.",
+      "Adicionales para Hazmat: Full Application for Hazmat Risks."
+    ],
+    "requisitos_binder": [],
+    "endosos": [],
+    "generalidades": [
+      "En el caso de Hazmat Haulers (no tienen mercados para este tipo de negocios en CA) se debe enviar los siguientes formularios: Hazardous Transportation AL & PD (https://drive.google.com/file/d/1e4i1NItVFCJrsyqsBUn-qp2SAVIZoR4I/view?usp=share_link), Hazmat New Venture Questionnaire (https://drive.google.com/file/d/1g8yeOZIIKwlpiHxFQjGea47R2LHlag0u/view?usp=share_link).",
+      "En el caso de flotas (hasta 10 unidades) existe un checklist con los documentos necesarios para hacer una submission así como una aplicación que debe ser diligenciada. Ambos se encuentran en los siguientes links: Fleet Application (https://drive.google.com/file/d/1rfWJMPromZgtisO0VkecwpEG4u60wmPX/view?usp=sharing), Fleet Checklist (https://docs.google.com/document/d/1DyBYdOEwRG-Yl0-8BsrG9AnkOxzVe1bC/edit?usp=sharing&ouid=113809053439192562695&rtpof=true&sd=true).",
+      "Pueden aceptar FA con 15% de Down Payment.",
+      "Tienen opciones de financiación.",
+      "Es necesario pago del DP por adelantado."
+    ]
+  },
+  "aseguradoras": [
+    {
+      "nombre": "IAT/Occidental/Wilshire",
+      "rating": "A- (Excellent)",
+      "estados_de_acceso": [
+        "Texas (TX)","Arizona (AZ)","New Mexico (NM)","Colorado (CO)","Georgia (GA)",
+        "North Carolina (NC)","Oklahoma (OK)","Illinois (IL)","Arkansas (AR)",
+        "Delaware (DE)","Idaho (ID)","Maine (ME)","Minnesota (MN)","Mississippi (MS)",
+        "Montana (MT)","North Dakota (ND)","Nebraska (NE)","New Hampshire (NH)",
+        "Rhode Island (RI)","South Carolina (SC)","Tennessee (TN)","Utah (UT)",
+        "Virginia (VA)","West Virginia (WV)","Wyoming (WY)"
+      ],
+      "coberturas": [],
+      "guidelines": {
+        "experiencia_de_negocio": [],
+        "mercancias": [],
+        "radio_de_operacion": [],
+        "vehiculos": [
+          "Se aceptan unidades de poder de hasta 25 años.",
+          "Se aceptan trailers de hasta 30 años.",
+          "Requiere inspección para unidades con más de 15 años."
+        ],
+        "conductores": [],
+        "tipos_de_operacion": [],
+        "bor": [],
+        "autoridades_adicionales": [],
+        "otros": [
+          "Requerido 11 unidades o más.",
+          "Vehicle inspection report."
+        ]
+      }
+    },
+    {
+      "nombre": "Northland",
+      "rating": "A++ (Superior)",
+      "estados_de_acceso": [
+        "Florida (FL)","Arizona (AZ)","New Mexico (NM)","Nevada (NV)",
+        "Colorado (CO)","Georgia (GA)","North Carolina (NC)","Oklahoma (OK)",
+        "Illinois (IL)","Arkansas (AR)","Delaware (DE)","Idaho (ID)",
+        "Maine (ME)","Minnesota (MN)","Mississippi (MS)","Montana (MT)",
+        "North Dakota (ND)","Nebraska (NE)","New Hampshire (NH)","Rhode Island (RI)",
+        "South Carolina (SC)","Tennessee (TN)","Utah (UT)","Virginia (VA)",
+        "West Virginia (WV)","Wyoming (WY)","Iowa (IA)","Wisconsin (WI)"
+      ],
+      "coberturas": [],
+      "guidelines": {
+        "experiencia_de_negocio": ["Deben tener 2 años o más en el negocio."],
+        "mercancias": [],
+        "radio_de_operacion": [],
+        "vehiculos": [],
+        "conductores": ["Mínimo 2 años de CDL."],
+        "tipos_de_operacion": [
+          "Sólo non–fleet en OK, AR, IL, ME, NE, ND; 10+ unidades en el resto de estados."
+        ],
+        "bor": [],
+        "autoridades_adicionales": [],
+        "otros": ["Las cuentas deben ser lo más limpias posibles."]
+      }
+    },
+    {
+      "nombre": "Crum & Forster - Fleet and Non-Fleet",
+      "rating": "A (Excellent)",
+      "estados_de_acceso": [],
+      "coberturas": [],
+      "guidelines": {
+        "experiencia_de_negocio": ["Cuentas con 3 años o más, sin alertas."],
+        "mercancias": [],
+        "radio_de_operacion": [],
+        "vehiculos": [],
+        "conductores": [],
+        "tipos_de_operacion": [
+          "1–5 unidades (pronto programa).",
+          "Flotas 5–10.",
+          "Flotas 11+."
+        ],
+        "bor": [],
+        "autoridades_adicionales": [],
+        "otros": []
+      }
+    },
+    {
+      "nombre": "Navigators Mercado para flotas",
+      "rating": "A+ (Superior)",
+      "estados_de_acceso": [],
+      "coberturas": [],
+      "guidelines": {
+        "experiencia_de_negocio": [],
+        "mercancias": [],
+        "radio_de_operacion": [],
+        "vehiculos": [],
+        "conductores": [],
+        "tipos_de_operacion": ["Flotas grandes (20 unidades o más)."],
+        "bor": [],
+        "autoridades_adicionales": [],
+        "otros": ["No toman nuevos negocios."]
+      }
+    },
+    {
+      "nombre": "Nico",
+      "rating": "A++ (Superior)",
+      "estados_de_acceso": [],
+      "coberturas": [],
+      "guidelines": {
+        "experiencia_de_negocio": [],
+        "mercancias": [],
+        "radio_de_operacion": [],
+        "vehiculos": [],
+        "conductores": [],
+        "tipos_de_operacion": [],
+        "bor": [],
+        "autoridades_adicionales": [],
+        "otros": []
+      }
+    },
+    {
+      "nombre": "AIG",
+      "rating": "B (Good)",
+      "estados_de_acceso": ["Todos los estados de USA"],
+      "coberturas": [],
+      "guidelines": {
+        "experiencia_de_negocio": [
+          "11 Unidades o más.",
+          "Deben tener 3 años o más en el negocio.",
+          "Contar con 2 años de CDL."
+        ],
+        "mercancias": [],
+        "radio_de_operacion": [],
+        "vehiculos": [],
+        "conductores": [],
+        "tipos_de_operacion": [
+          "Dry Van",
+          "Reefer",
+          "Flatbed",
+          "Intermodal",
+          "Auto Hauler",
+          "Bulk Commodities - Long Haul/Short Haul"
+        ],
+        "bor": [],
+        "autoridades_adicionales": [],
+        "otros": []
+      }
+    },
+    {
+      "nombre": "Westchester",
+      "rating": "A++ (Superior)",
+      "estados_de_acceso": [],
+      "coberturas": [],
+      "guidelines": {
+        "experiencia_de_negocio": [],
+        "mercancias": [],
+        "radio_de_operacion": [],
+        "vehiculos": [],
+        "conductores": [],
+        "tipos_de_operacion": [],
+        "bor": [],
+        "autoridades_adicionales": [],
+        "otros": [
+          "Puede considerar 50% de exposición a Hazmats para flotas de 10 o más, cuentas con mínimo 2 años con CAB e historial de pérdidas limpio.",
+          "Pueden considerar Van Haulers de commodities generales para cuentas con mínimo 20 unidades para AL/GL, mínimo 5 años de operaciones, CAB, pérdidas y finanzas limpias.",
+          "Pueden considerar hacer Cargo y Polución monoline."
+        ]
+      }
+    },
+    {
+      "nombre": "Freberg Arch",
+      "rating": "A (Excellent)",
+      "estados_de_acceso": ["La mayoría de los estados de USA"],
+      "coberturas": [],
+      "guidelines": {
+        "experiencia_de_negocio": ["Nuevos negocios menos de 5 unidades."],
+        "mercancias": [],
+        "radio_de_operacion": [],
+        "vehiculos": [],
+        "conductores": [],
+        "tipos_de_operacion": [],
+        "bor": [],
+        "autoridades_adicionales": [],
+        "otros": [
+          "Tiene que tener al menos 25% de exposición a Hazmats o más.",
+          "Pueden considerar nuevos negocios que no estén relacionadas con petróleo o gas."
+        ]
+      }
+    },
+    {
+      "nombre": "Canal",
+      "rating": "A- (Excellent)",
+      "estados_de_acceso": [
+        "Texas (TX)","Arizona (AZ)","New Mexico (NM)","Colorado (CO)",
+        "Georgia (GA)","North Carolina (NC)","Oklahoma (OK)","Illinois (IL)",
+        "Arkansas (AR)","Delaware (DE)","Idaho (ID)","Maine (ME)","Minnesota (MN)",
+        "Mississippi (MS)","Montana (MT)","North Dakota (ND)","Nebraska (NE)",
+        "New Hampshire (NH)","Rhode Island (RI)","South Carolina (SC)",
+        "Tennessee (TN)","Utah (UT)","Virginia (VA)","West Virginia (WV)","Wyoming (WY)"
+      ],
+      "coberturas": [],
+      "guidelines": {
+        "experiencia_de_negocio": [],
+        "mercancias": [],
+        "radio_de_operacion": [],
+        "vehiculos": [],
+        "conductores": [],
+        "tipos_de_operacion": [],
+        "bor": ["BORs toman 7 días en honrarse, se necesita carta membreteada."],
+        "autoridades_adicionales": [],
+        "otros": [
+          "NO SOMETER CON RPS SI YA SE SOMETIÓ CON LSR.",
+          "Hacen AL, PD, MTC y GL, no disponibles en Monolin.",
+          "No hacen AL para riesgos con Broker Authority ni Household Good Mover.",
+          "Con Canal podemos obtener créditos o mejorar precio siempre que no haya alertas.",
+          "Múltiples reglas para new ventures, long haul, licencias, experiencia y exposiciones (ver prompt).",
+          "Detalles de dumps: ≥2 años en el negocio, arena y grava, ≤2 unidades, no basura ni landfill.",
+          "Pickups: ≥3 años, Dually Type Trucks, Fifth Wheel Hitch, CDL con ≥2 años, no uso personal ni residencia.",
+          "Ver detalles por estado en presentación de Canal (link en prompt)."
+        ]
+      }
+    }
+  ]
+}

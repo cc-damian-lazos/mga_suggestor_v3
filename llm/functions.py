@@ -57,7 +57,7 @@ def create_documents_from_mga_data(mgas_data: List[dict]) -> List[Document]:
     """
     documents = []
     for mga_data in mgas_data:
-        mga_name = mga_data['mga']
+        mga_name = mga_data['mga']['name']
         document = Document(
             page_content=str(mga_data),
             metadata={'mga': str(mga_name).lower()}

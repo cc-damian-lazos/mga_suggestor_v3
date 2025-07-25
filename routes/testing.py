@@ -32,7 +32,7 @@ def testing_get_document():
             "filter": {"metadata.mga": "amwins"}
         })
     query = "La mga AmWins puede cotizar en Texas?"
-    documents = mongo_vectore_store.similarity_search(query, k=1, filter={'metadata.mga': 'amwins'})
+    documents = mongo_vectore_store.similarity_search(query, k=1)
     # documents = retriever.invoke(query)
     print(documents)
     return render_template('testing.html', response=documents)

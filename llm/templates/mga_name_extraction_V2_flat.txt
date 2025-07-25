@@ -26,10 +26,6 @@ Si no encuentras ninguna semejanza del nombre de la MGA con alguno de los nombre
 
 
 
-
-
-
-
 Tu tarea es identificar el nombre de una agencia MGA mencionada en un mensaje de usuario. 
 
 Tienes acceso a una lista de nombres válidos de MGAs en el siguiente contexto:

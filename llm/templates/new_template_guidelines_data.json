@@ -1,0 +1,71 @@
+{
+  "mga": {
+    "name": ""
+  },
+  "details": {
+    "accessStates": [
+      {"name": ""},
+      {"name": ""}
+    ],
+    "quotingOptions": [
+        ""
+    ],
+    "additionalCoverages": [
+      {
+        "name": "",
+        "requirements": []
+      }
+    ],
+    "quotingRequirements": [
+        ""
+    ],
+    "binderRequirements": [
+        ""
+    ],
+    "endorsements": [],
+    "generals": [
+        ""
+    ]
+  },
+  "insurers": [
+    {
+      "name": "",
+      "rating": "",
+      "accessStates": [
+        {"name": ""}
+      ],
+      "coverages": [
+        {"name": ""}
+      ],
+      "guidelines": {
+        "businessExperience": [
+            ""
+        ],
+        "commodities": [
+            ""
+        ],
+        "operationRadius": [
+            ""
+        ],
+        "vehicles": [
+            ""
+        ],
+        "drivers": [
+            ""
+        ],
+        "operationTypes": [
+            ""
+        ],
+        "bor": [
+            ""
+        ],
+        "additionalAuthorities": [
+            ""
+        ],
+        "others": [
+            ""
+        ]
+      }
+    }
+  ]
+}
