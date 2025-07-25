@@ -21,6 +21,7 @@ Deprecated==1.2.18
 distro==1.9.0
 dnspython==2.7.0
 durationpy==0.9
+einops==0.8.1
 fastapi==0.115.12
 filelock==3.18.0
 Flask==3.1.1
@@ -52,6 +53,7 @@ langchain-chroma==0.2.3
 langchain-community==0.3.24
 langchain-core==0.3.60
 langchain-huggingface==0.2.0
+langchain-mongodb==0.6.2
 langchain-ollama==0.3.3
 langchain-text-splitters==0.3.8
 langgraph==0.4.8
@@ -59,6 +61,7 @@ langgraph-checkpoint==2.0.26
 langgraph-prebuilt==0.2.2
 langgraph-sdk==0.1.70
 langsmith==0.3.42
+lark==1.2.2
 markdown-it-py==3.0.0
 MarkupSafe==3.0.2
 marshmallow==3.26.1

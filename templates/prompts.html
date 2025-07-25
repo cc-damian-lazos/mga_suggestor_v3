@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MGA Prompts Manager</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='prompts.css') }}">
+</head>
+<body>
+    <div class="prompts__container">
+        <div class="prompts-header">
+            <h1>📝 MGA Prompts Manager</h1>
+            <p>Gestiona, crea y edita tus prompts</p>
+            
+            <!-- Botones de acción global -->
+            <div class="global-actions">
+                <button onclick="showCreateModal()" class="primary">➕ Nuevo Prompt</button>
+                <button onclick="exportPrompts()">📤 Exportar</button>
+                <label for="importFile" class="import-btn">📥 Importar</label>
+                <input type="file" id="importFile" accept=".json" style="display: none;" onchange="importPrompts(event)">
+            </div>
+        </div>
+
+        <div class="prompts-content">
+            <!-- Lista de Prompts -->
+            <div class="prompts-list">
+                <h2>Prompts Disponibles</h2>
+                <div class="search-box">
+                    <input type="text" id="searchPrompts" placeholder="Buscar prompt..." />
+                </div>
+                
+                <div class="prompts-grid" id="promptsGrid">
+                    <div class="loading">Cargando prompts...</div>
+                </div>
+            </div>
+
+            <!-- Editor de Prompt -->
+            <div class="prompt-editor" id="promptEditor" style="display: none;">
+                <div class="editor-header">
+                    <h2 id="editorTitle">Selecciona un prompt para editar</h2>
+                    <div class="editor-actions">
+                        <button onclick="duplicateCurrentPrompt()" title="Duplicar">📋</button>
+                        <button onclick="deleteCurrentPrompt()" class="danger" title="Eliminar">🗑️</button>
+                        <button onclick="closeEditor()">Cancelar</button>
+                        <button class="primary" onclick="savePrompt()">Guardar Cambios</button>
+                    </div>
+                </div>
+
+                <div id="messageContainer"></div>
+
+                <form id="promptForm">
+                    <input type="hidden" id="promptId" />
+                    
+                    <div class="form-group">
+                        <label for="promptName">Nombre del Prompt:</label>
+                        <input type="text" id="promptName" readonly />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="promptTemplate">Template:</label>
+                        <textarea id="promptTemplate" rows="15" placeholder="Escribe aquí el template del prompt..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="inputVariables">Variables de Input:</label>
+                        <input type="text" id="inputVariables" placeholder="context, question" />
+                        <small>Separadas por comas</small>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Mensaje inicial cuando no hay prompt seleccionado -->
+            <div class="no-selection" id="noSelection">
+                <h2>👈 Selecciona un prompt de la lista para comenzar a editarlo</h2>
+                <p>Haz clic en cualquier prompt de la izquierda para ver y modificar su contenido.</p>
+                <p>O crea un nuevo prompt usando el botón "➕ Nuevo Prompt"</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal para crear nuevo prompt -->
+    <div class="modal" id="createModal" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Crear Nuevo Prompt</h2>
+                <button onclick="closeCreateModal()" class="close">&times;</button>
+            </div>
+            
+            <form id="createForm">
+                <div class="form-group">
+                    <label for="newPromptName">Nombre del Prompt:</label>
+                    <input type="text" id="newPromptName" required placeholder="Ej: tool_questions_support_v4" />
+                </div>
+
+                <div class="form-group">
+                    <label for="newPromptTemplate">Template:</label>
+                    <textarea id="newPromptTemplate" rows="10" required placeholder="Escribe aquí el template inicial..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="newInputVariables">Variables de Input:</label>
+                    <input type="text" id="newInputVariables" placeholder="context, question" />
+                    <small>Separadas por comas</small>
+                </div>
+
+                <div class="modal-actions">
+                    <button type="button" onclick="closeCreateModal()">Cancelar</button>
+                    <button type="submit" class="primary">Crear Prompt</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal de confirmación -->
+    <div class="modal" id="confirmModal" style="display: none;">
+        <div class="modal-content small">
+            <div class="modal-header">
+                <h2 id="confirmTitle">Confirmar acción</h2>
+            </div>
+            
+            <p id="confirmMessage">¿Estás seguro?</p>
+            
+            <div class="modal-actions">
+                <button onclick="closeConfirmModal()">Cancelar</button>
+                <button class="danger" id="confirmButton">Confirmar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='prompts.js') }}"></script>
+</body>
+</html>

@@ -96,6 +96,7 @@ def tool_for_retrieving_guidelines(messages: List[BaseMessage]):
 def tool_for_matching_mga():
     pass
 
+
 @tool(description=(
     "Recomienda la o las mejores MGA para cotizar a un cliente, según las características proporcionadas del mismo por el usuario. "
     "Analiza variables como tipo de operación, ubicación, cantidad de unidades, tipo de carga, y más. "
@@ -103,6 +104,7 @@ def tool_for_matching_mga():
 ))
 def tool_for_mga_suggestions(messages: List[BaseMessage]):
     pass
+
 
 @tool(
     description='Esta tool le cuenta un chiste al usuario cuando pide que se le cuente un chiste'

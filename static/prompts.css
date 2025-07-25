@@ -1,0 +1,533 @@
+/* Contenedor principal de prompts - similar a chat__container */
+.prompts__container {
+    width: 95%;
+    max-width: 1200px;
+    height: 85vh;
+    background-color: rgba(15, 122, 155, 0.2);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+/* Header del gestor de prompts */
+.prompts-header {
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    background-color: rgba(6, 47, 60, 0.1);
+}
+
+.prompts-header h1 {
+    color: rgb(236, 236, 236);
+    font-size: 2rem;
+    margin-bottom: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.prompts-header p {
+    color: rgb(236, 236, 236);
+    font-size: 1rem;
+    opacity: 0.8;
+}
+
+/* Contenido principal */
+.prompts-content {
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+}
+
+/* Lista de prompts */
+.prompts-list {
+    width: 35%;
+    padding: 20px;
+    overflow-y: auto;
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.prompts-list h2 {
+    color: rgb(236, 236, 236);
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.search-box {
+    margin-bottom: 15px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    outline: none;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.prompts-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* Tarjetas de prompt - similar a .message */
+.prompt-card {
+    background-color: rgba(6, 47, 60, 0.1);
+    border-radius: 5px;
+    padding: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.prompt-card:hover {
+    background-color: rgba(6, 47, 60, 0.2);
+    transform: translateY(-1px);
+}
+
+.prompt-card.active {
+    border-color: #3498db;
+    background-color: rgba(52, 152, 219, 0.1);
+}
+
+.prompt-card h3 {
+    color: rgb(236, 236, 236);
+    font-size: 1rem;
+    margin-bottom: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.prompt-card p {
+    color: rgb(236, 236, 236);
+    font-size: 0.8rem;
+    opacity: 0.7;
+    margin: 2px 0;
+}
+
+/* Editor de prompts */
+.prompt-editor {
+    width: 65%;
+    padding: 20px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.editor-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.editor-header h2 {
+    color: rgb(236, 236, 236);
+    font-size: 1.3rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.editor-actions {
+    display: flex;
+    gap: 10px;
+}
+
+/* Botones - usando el estilo existente */
+.editor-actions button {
+    padding: 10px 15px;
+    background-color: #666;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: background-color 0.3s;
+}
+
+.editor-actions button.primary {
+    background-color: #3498db;
+}
+
+.editor-actions button:hover {
+    opacity: 0.9;
+}
+
+/* Formulario */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: rgb(236, 236, 236);
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    outline: none;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 4px;
+    font-family: 'Courier New', monospace;
+    font-size: 13px;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 200px;
+}
+
+.form-group small {
+    color: rgb(236, 236, 236);
+    font-size: 0.8rem;
+    opacity: 0.7;
+    display: block;
+    margin-top: 3px;
+}
+
+/* Estados de carga y mensajes */
+.loading {
+    text-align: center;
+    padding: 20px;
+    color: rgb(236, 236, 236);
+    opacity: 0.7;
+}
+
+.error {
+    background-color: rgba(231, 76, 60, 0.2);
+    color: rgb(236, 236, 236);
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    border-left: 4px solid #e74c3c;
+}
+
+.success {
+    background-color: rgba(46, 204, 113, 0.2);
+    color: rgb(236, 236, 236);
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    border-left: 4px solid #2ecc71;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .prompts-content {
+        flex-direction: column;
+    }
+    
+    .prompts-list {
+        width: 100%;
+        max-height: 200px;
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    
+    .prompt-editor {
+        width: 100%;
+    }
+    
+    .prompts__container {
+        width: 98%;
+        height: 90vh;
+    }
+}
+
+/* Scrollbar personalizado para mantener el tema */
+.prompts-list::-webkit-scrollbar,
+.prompt-editor::-webkit-scrollbar {
+    width: 8px;
+}
+
+.prompts-list::-webkit-scrollbar-track,
+.prompt-editor::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+}
+
+.prompts-list::-webkit-scrollbar-thumb,
+.prompt-editor::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 4px;
+}
+
+.prompts-list::-webkit-scrollbar-thumb:hover,
+.prompt-editor::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.5);
+}
+
+/* Agregar al final del archivo existente: */
+
+.no-selection {
+    width: 65%;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.no-selection h2 {
+    color: rgb(236, 236, 236);
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.no-selection p {
+    color: rgb(236, 236, 236);
+    opacity: 0.7;
+    font-size: 1rem;
+}
+
+#messageContainer {
+    margin-bottom: 15px;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Agregar al final del archivo existente: */
+
+/* Acciones globales */
+.global-actions {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.global-actions button,
+.global-actions .import-btn {
+    padding: 8px 15px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.9rem;
+    transition: background-color 0.3s;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.global-actions button:hover,
+.global-actions .import-btn:hover {
+    background-color: #2980b9;
+}
+
+/* Botones de peligro */
+.danger {
+    background-color: #e74c3c !important;
+}
+
+.danger:hover {
+    background-color: #c0392b !important;
+}
+
+/* Modales */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background-color: rgba(15, 122, 155, 0.9);
+    border-radius: 8px;
+    padding: 0;
+    width: 90%;
+    max-width: 600px;
+    max-height: 80vh;
+    overflow-y: auto;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.modal-content.small {
+    max-width: 400px;
+}
+
+.modal-header {
+    background-color: rgba(6, 47, 60, 0.3);
+    padding: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modal-header h2 {
+    color: rgb(236, 236, 236);
+    font-size: 1.3rem;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+.close {
+    background: none;
+    border: none;
+    color: rgb(236, 236, 236);
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding: 0;
+    width: 30px;
+    height: 30px;
+}
+
+.close:hover {
+    color: #e74c3c;
+}
+
+.modal form {
+    padding: 20px;
+}
+
+.modal-actions {
+    padding: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    background-color: rgba(6, 47, 60, 0.2);
+}
+
+.modal-actions button {
+    padding: 10px 20px;
+    background-color: #666;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.modal-actions button.primary {
+    background-color: #3498db;
+}
+
+.modal p {
+    color: rgb(236, 236, 236);
+    padding: 20px;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Animaciones para modales */
+.modal {
+    animation: fadeIn 0.3s ease;
+}
+
+.modal-content {
+    animation: slideIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideIn {
+    from { transform: translateY(-50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+/* Acciones adicionales en tarjetas */
+.prompt-card {
+    position: relative;
+}
+
+.prompt-card-actions {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    display: none;
+    gap: 5px;
+}
+
+.prompt-card:hover .prompt-card-actions {
+    display: flex;
+}
+
+.prompt-card-actions button {
+    width: 25px;
+    height: 25px;
+    border: none;
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    cursor: pointer;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.prompt-card-actions button:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+/* Responsive para modales */
+@media (max-width: 768px) {
+    .modal-content {
+        width: 95%;
+        margin: 10px;
+    }
+    
+    .global-actions {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .global-actions button,
+    .global-actions .import-btn {
+        width: 200px;
+    }
+}
+
+/* Estados de carga mejorados */
+.loading-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.loading-spinner {
+    color: rgb(236, 236, 236);
+    font-size: 1.2rem;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
