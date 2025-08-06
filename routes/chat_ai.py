@@ -17,11 +17,15 @@ def chat_window():
 @blp.route('/chat', methods=['POST'])
 def chat_to_llm():
     user_message = request.json['user_message']
+    
     state = {
         'messages': [{'role': 'user', 'content': user_message}]
     }
+    
     agent_invoke = agent.invoke(state)
+    
     ai_messages = agent_invoke['messages']
     ai_message = ai_messages[-1]
     response = ai_message.content
+    
     return jsonify({'response': response})

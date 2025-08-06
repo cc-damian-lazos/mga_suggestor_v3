@@ -66,6 +66,6 @@ def node_testing_one(state):
     
     Esta funcion genera un chiste aleatorio.
     '''
-    response = model.invoke('Cuentame un chiste')
+    response = model.invoke('Cuentame un chiste de fantasmas')
     state['response'] = response.content
     return state

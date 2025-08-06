@@ -13,6 +13,7 @@ from llm.nodes import (
     node_generate_response,
     node_retrieving_guidelines,
 )
+
 from llm.prompts import mga_question_prompt, retrieve_mga_guidelines_prompt
 
 
@@ -98,12 +99,33 @@ def tool_for_matching_mga():
 
 
 @tool(description=(
+    "Usa esta tool si el usuario envía informacion de un cliente en este formato: {'state': '', 'years_of_experience': '', 'miles': '', 'commodities': [], 'drivers': [], 'coverages': [{'name': '', 'deductible': 0, 'limit': 0}], 'vehicles': [], 'additional_comments': ''}"
     "Recomienda la o las mejores MGA para cotizar a un cliente, según las características proporcionadas del mismo por el usuario. "
-    "Analiza variables como tipo de operación, ubicación, cantidad de unidades, tipo de carga, y más. "
-    "Úsala para preguntas como '¿Con quién puedo cotizar a este cliente nuevo de Texas con 3 unidades?, etc'"
 ))
 def tool_for_mga_suggestions(messages: List[BaseMessage]):
-    pass
+    print('ENTRÓ A LA TOOL DE MGA SUGGESTIONS!!!!')
+
+    question = next((message.content for message in reversed(
+        messages) if message.type == "human"), messages[-1].content)
+    
+    state: GraphState = {
+        "question": question,
+        "messages": messages,
+        "response": "",
+        "mga": "",
+        "context": ""
+    }
+    
+    state_graph = StateGraph(state_schema=GraphState)
+    
+    state_graph.add_node('start_test', node_testing_one)
+    
+    state_graph.add_edge(START, 'start_test')
+    state_graph.add_edge('start_test', END)
+    
+    compiled_graph = state_graph.compile()
+    final_state = compiled_graph.invoke(state)
+    return final_state['response']
 
 
 @tool(
@@ -133,4 +155,4 @@ def graph_for_testing(messages: List[BaseMessage]):
     return final_state['response']
 
 
-tools = [tool_for_questions_support, tool_for_retrieving_guidelines,graph_for_testing]
+tools = [tool_for_questions_support, tool_for_retrieving_guidelines, tool_for_mga_suggestions, graph_for_testing]

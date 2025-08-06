@@ -10,14 +10,14 @@
 <body>
     <div class="prompts__container">
         <div class="prompts-header">
-            <h1>📝 MGA Prompts Manager</h1>
+            <h1>MGA Prompts Manager</h1>
             <p>Gestiona, crea y edita tus prompts</p>
             
             <!-- Botones de acción global -->
             <div class="global-actions">
-                <button onclick="showCreateModal()" class="primary">➕ Nuevo Prompt</button>
-                <button onclick="exportPrompts()">📤 Exportar</button>
-                <label for="importFile" class="import-btn">📥 Importar</label>
+                <button onclick="showCreateModal()" class="primary">Nuevo Prompt</button>
+                <button onclick="exportPrompts()">Exportar</button>
+                <label for="importFile" class="import-btn">Importar</label>
                 <input type="file" id="importFile" accept=".json" style="display: none;" onchange="importPrompts(event)">
             </div>
         </div>
@@ -72,9 +72,9 @@
 
             <!-- Mensaje inicial cuando no hay prompt seleccionado -->
             <div class="no-selection" id="noSelection">
-                <h2>👈 Selecciona un prompt de la lista para comenzar a editarlo</h2>
+                <h2>Selecciona un prompt de la lista para comenzar a editarlo</h2>
                 <p>Haz clic en cualquier prompt de la izquierda para ver y modificar su contenido.</p>
-                <p>O crea un nuevo prompt usando el botón "➕ Nuevo Prompt"</p>
+                <p>O crea un nuevo prompt usando el botón "Nuevo Prompt"</p>
             </div>
         </div>
     </div>

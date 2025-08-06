@@ -1,9 +1,8 @@
-import os
-
 from langchain.prompts import (
     load_prompt, 
     PromptTemplate, 
     ChatPromptTemplate,
+    MessagesPlaceholder,
     HumanMessagePromptTemplate, 
     SystemMessagePromptTemplate,
     )
@@ -19,29 +18,30 @@ class PromptProvider:
         return prompt
     
     
-    def mga_name_extraction_prompt(self, prompt_file_name):
-        template = self.get_prompt_from_db(prompt_file_name)['template']
+    def mga_name_extraction_prompt(self, prompt_name):
+        template = self.get_prompt_from_db(prompt_name)['template']
         prompt = ChatPromptTemplate.from_messages([
             HumanMessagePromptTemplate.from_template(template=template)
         ])
         return prompt
     
-    def mga_question_prompt(self, prompt_file_name):
-        template = self.get_prompt_from_db(prompt_file_name)['template']
+    def mga_question_prompt(self, prompt_name):
+        template = self.get_prompt_from_db(prompt_name)['template']
         prompt = ChatPromptTemplate.from_messages([
             HumanMessagePromptTemplate.from_template(template=template)
         ])
         return prompt
     
-    def agent_system_message_prompt(self, prompt_file_name):
-        template = self.get_prompt_from_db(prompt_file_name)['template']
+    def agent_system_message_prompt(self, prompt_name):
+        template = self.get_prompt_from_db(prompt_name)['template']
         prompt = ChatPromptTemplate.from_messages([
-            SystemMessagePromptTemplate.from_template(template=template)
+            SystemMessagePromptTemplate.from_template(template=template),
+            MessagesPlaceholder(variable_name="messages")
             ])
         return prompt
     
-    def mga_guidelines_retrieve_prompt(self, prompt_file_nane):
-        template = self.get_prompt_from_db(prompt_file_nane)['template']
+    def mga_guidelines_retrieve_prompt(self, prompt_name):
+        template = self.get_prompt_from_db(prompt_name)['template']
         prompt = ChatPromptTemplate.from_messages([
             HumanMessagePromptTemplate.from_template(template=template)
         ])
