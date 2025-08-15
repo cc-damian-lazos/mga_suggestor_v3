@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Guidelines Manager</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="{{ url_for('static', filename='guidelines_manager.css') }}">
+</head>
+<body>
+<div class="admin__container">
+  <div class="admin-header">
+    <h1>Guidelines Manager</h1>
+    <p>MGA, Companies and Guidelines Data</p>
+  </div>
+
+  <div id="flashMessages" style="padding:0 22px;"></div>
+
+  <div class="admin-content">
+    <!-- FORMS -->
+    <div class="forms-column">
+      <!-- MGA FORM -->
+      <form id="mgaForm" class="form-card fade-in" autocomplete="off">
+        <h2>MGA</h2>
+        <input type="hidden" name="id" />
+        <div class="form-group">
+          <label>Nombre</label>
+          <input name="name" required placeholder="ej: amwins">
+        </div>
+        <div class="form-group">
+          <label>Details (JSON structure)</label>
+          <textarea name="details" placeholder='{"accessStates": [], "quotingOptions": [], "additionalCoverages": []}'></textarea>
+        </div>
+        <div class="form-group">
+          <label>Insurers (Companies)</label>
+          <select name="insurers" multiple id="mgaInsurersSelect"></select>
+        </div>
+        <div class="btn-row">
+          <button type="submit">Guardar</button>
+          <button type="button" class="secondary" data-action="reset-mga">Limpiar</button>
+        </div>
+        <div class="alert info" style="display:none" id="mgaMsg"></div>
+      </form>
+
+      <!-- COMPANY FORM -->
+      <form id="companyForm" class="form-card fade-in" autocomplete="off">
+        <h2>Company</h2>
+        <input type="hidden" name="id" />
+        <div class="form-group">
+          <label>Nombre</label>
+          <input name="name" required placeholder="ej: Northland ...">
+        </div>
+        <div class="form-group">
+          <label>Rate</label>
+          <select name="rating" required>
+            <option value="">--Seleccione--</option>
+            {% for rate in rates %}
+            <option value="{{ rate }}">{{ rate or '(sin rating)' }}</option>
+            {% endfor %}
+          </select>
+        </div>
+        <div class="form-group">
+          <label>MGAs asociadas</label>
+          <select name="mgas" multiple id="companyMgasSelect"></select>
+        </div>
+        <div class="btn-row">
+          <button type="submit">Guardar</button>
+          <button type="button" class="secondary" data-action="reset-company">Limpiar</button>
+        </div>
+        <div class="alert info" style="display:none" id="companyMsg"></div>
+      </form>
+
+      <!-- GUIDELINES FORM -->
+      <form id="guidelineForm" class="form-card fade-in" autocomplete="off">
+        <h2>Guidelines</h2>
+        <input type="hidden" name="id" />
+        <div class="form-group">
+          <label>MGA</label>
+          <select name="mga_id" required id="guidelineMGASelect"></select>
+        </div>
+        <div class="form-group">
+          <label>Company</label>
+          <select name="company_id" required id="guidelineCompanySelect"></select>
+        </div>
+        <div class="form-group">
+          <label>Details (JSON)</label>
+          <textarea name="details" placeholder='{"accessStates": [], "coverages": [], "guidelines": {...}}'></textarea>
+        </div>
+        <div class="btn-row">
+          <button type="submit">Guardar</button>
+          <button type="button" class="secondary" data-action="reset-guideline">Limpiar</button>
+        </div>
+        <div class="alert info" style="display:none" id="guidelineMsg"></div>
+      </form>
+    </div>
+
+    <!-- Columna Tables -->
+    <div class="tables-column">
+      <div class="tables-block fade-in">
+        <div class="tables-block-header">
+          <h3>DATA BASES</h3>
+          <div class="table-actions">
+            <button type="button" class="outline" id="refreshAllBtn">Refrescar</button>
+          </div>
+        </div>
+        <div class="tables-block-body">
+
+          <!-- MGA'S PANEL -->
+            <div class="table-wrapper">
+              <h4>MGA's</h4>
+              <div class="table-scroll">
+                <table id="mgaTable">
+                  <thead>
+                    <tr>
+                      <th>Nombre</th>
+                      <th>Insurers</th>
+                      <th>Acciones</th>
+                    </tr>
+                  </thead>
+                  <tbody></tbody>
+                </table>
+              </div>
+            </div>
+
+          <!-- Tabla Companies -->
+            <div class="table-wrapper">
+              <h4>Companies</h4>
+              <div class="table-scroll">
+                <table id="companyTable">
+                  <thead>
+                    <tr>
+                      <th>Nombre</th>
+                      <th>Rating</th>
+                      <th>MGAs</th>
+                      <th>Acc.</th>
+                    </tr>
+                  </thead>
+                  <tbody></tbody>
+                </table>
+              </div>
+            </div>
+
+          <!-- Tabla Guidelines -->
+            <div class="table-wrapper">
+              <h4>Guidelines</h4>
+              <div class="table-scroll">
+                <table id="guidelineTable">
+                  <thead>
+                    <tr>
+                      <th>MGA</th>
+                      <th>Company</th>
+                      <th>Acc.</th>
+                    </tr>
+                  </thead>
+                  <tbody></tbody>
+                </table>
+              </div>
+            </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="admin-footer">
+    <span class="loading-inline" id="adminStatus"></span>
+  </div>
+</div>
+
+<script src="{{ url_for('static', filename='guidelines_manager.js') }}"></script>
+</body>

@@ -6,6 +6,8 @@ from routes.prompts import blp as PromptsBlueprint
 from routes.chat_ai import blp as ChatToAIBlueprint
 from routes.suggest_mga import blp as SuggestMGABlueprint
 from routes.vectorstore import blp as VectorstoreBlueprint
+from routes.guidelines_manager import blp as GuidelinesManagerBlueprint
+
 
 
 load_dotenv()
@@ -18,5 +20,6 @@ def create_app():
     app.register_blueprint(ChatToAIBlueprint)
     app.register_blueprint(SuggestMGABlueprint)
     app.register_blueprint(VectorstoreBlueprint)
+    app.register_blueprint(GuidelinesManagerBlueprint)
     
     return app

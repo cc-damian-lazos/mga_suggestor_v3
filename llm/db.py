@@ -15,14 +15,23 @@ mongo_db_client = MongoDB(
     direct_connection=False,
     )
 
-mongo_db_atlas_client = MongoDBAtlas(
+mongo_db_atlas_client = MongoDB(
+    db_url=os.getenv('DB_ATLAS_VECTOR_MGA_SUGGESTOR_URL'),
+    db_name=os.getenv('DB_MGA_SUGGESTOR_NAME'),
+    direct_connection=False
+)
+
+mongo_atlas_vector_search = MongoDBAtlas(
     db_url=os.getenv('DB_ATLAS_VECTOR_MGA_SUGGESTOR_URL'),
     db_name=os.getenv('DB_MGA_SUGGESTOR_NAME'),
 )
 
 
 prompts_db = mongo_db_client.get_collection('prompts')
-guidelines_db = mongo_db_atlas_client.atlas_vector_search(
+mgas_db = mongo_db_atlas_client.get_collection('mga')
+companies_db = mongo_db_atlas_client.get_collection('companies')
+guidelines_db = mongo_db_atlas_client.get_collection('guidelines')
+vector_search_db = mongo_atlas_vector_search.atlas_vector_search(
     collection_name='testing',
     embedding_function=embedding_function,
 )

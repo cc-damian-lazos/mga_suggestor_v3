@@ -19,28 +19,28 @@ def submit_client_data():
         if not data.get('years_of_experience'):
             return jsonify({'error': 'Years of Experience es requerido'}), 400
                 
-        client_data = {
-            'state': data['state'],
-            'years_of_experience': int(data['years_of_experience']) if data['years_of_experience'] else 0,
-            'commodities': data['commodities'],
-            'miles': data['miles'],
-            'drivers': data['drivers'],
-            'coverages': data['coverages'],
-            'vehicles': data['vehicles'],
-            'additional_comments': data.get('additional_comments', ''),
-        }
+        # client_data = {
+        #     'state': data['state'],
+        #     'years_of_experience': int(data['years_of_experience']) if data['years_of_experience'] else 0,
+        #     'commodities': data['commodities'],
+        #     'miles': data['miles'],
+        #     'drivers': data['drivers'],
+        #     'coverages': data['coverages'],
+        #     'vehicles': data['vehicles'],
+        #     'additional_comments': data.get('additional_comments', ''),
+        # }
         
-        user_message = f"""
-        Sugiere con que MGA's y compañias aseguradoras poder cotizar a este cliente
-        de acuerdo a las siguientes caracteristicas:
+        # user_message = f"""
+        # Sugiere con que MGA's y compañias aseguradoras poder cotizar a este cliente
+        # de acuerdo a las siguientes caracteristicas:
         
-        {client_data}
-        """
+        # {client_data}
+        # """
         
         state = {
-        'messages': [{'role': 'user', 'content': str(client_data)}]
+        'messages': [{'role': 'user', 'content': str(data)}]
         }
-        
+                
         agent_invoke = agent.invoke(state)
         ai_messages = agent_invoke['messages']
         ai_message = ai_messages[-1]

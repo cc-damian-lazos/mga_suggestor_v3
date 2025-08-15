@@ -2,7 +2,9 @@ import os
 import json
 from typing import List
 from pathlib import Path
+from bson import ObjectId
 from difflib import get_close_matches
+
 
 from langchain.schema import Document
 
@@ -70,3 +72,25 @@ def find_mga_name_on_message(user_message, mga_names_list, cutoff=0.6):
     match = get_close_matches(user_message.lower(), mga_names, n=1, cutoff=cutoff)
     print(f'MATCHES ENCONTRADOS: {match}')
     return match[0] if match else ''
+
+def to_object_id(val):
+    if isinstance(val, ObjectId):
+        return val
+    try:
+        return ObjectId(val)
+    except Exception:
+        return None
+
+def parse_json_field(raw, default=None):
+    if isinstance(raw, dict):
+        return raw
+    if raw is None or raw == "":
+        return default if default is not None else {}
+    try:
+        return json.loads(raw)
+    except Exception:
+        raise ValueError("JSON inválido")
+
+def str_id(doc):
+    doc['_id'] = str(doc['_id'])
+    return doc

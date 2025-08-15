@@ -1,3 +1,4 @@
+import ast
 from typing import List
 
 from langchain.schema import BaseMessage
@@ -99,14 +100,19 @@ def tool_for_matching_mga():
 
 
 @tool(description=(
-    "Usa esta tool si el usuario envía informacion de un cliente en este formato: {'state': '', 'years_of_experience': '', 'miles': '', 'commodities': [], 'drivers': [], 'coverages': [{'name': '', 'deductible': 0, 'limit': 0}], 'vehicles': [], 'additional_comments': ''}"
-    "Recomienda la o las mejores MGA para cotizar a un cliente, según las características proporcionadas del mismo por el usuario. "
+    "Recomienda las mejores MGA para cotizar a un cliente basándose en sus características específicas. "
+    "Usa esta herramienta cuando el usuario proporcione datos estructurados del cliente (JSON) con información como: "
+    "estado, años de experiencia, millaje, commodities, conductores, coberturas y vehículos. "
+    "Formato esperado: {'state': '', 'years_of_experience': '', 'miles': '', 'commodities': [], 'drivers': [], 'coverages': [], 'vehicles': [], 'additional_comments': ''}"
 ))
 def tool_for_mga_suggestions(messages: List[BaseMessage]):
     print('ENTRÓ A LA TOOL DE MGA SUGGESTIONS!!!!')
 
-    question = next((message.content for message in reversed(
-        messages) if message.type == "human"), messages[-1].content)
+    question = ast.literal_eval(next((message.content for message in reversed(
+        messages) if message.type == "human"), messages[-1].content))
+    
+    
+    print(f'ESTE ES EL QUESTION: {question}')
     
     state: GraphState = {
         "question": question,
@@ -115,6 +121,8 @@ def tool_for_mga_suggestions(messages: List[BaseMessage]):
         "mga": "",
         "context": ""
     }
+    
+    print(f'ESTE ES EL STATE: {state}')
     
     state_graph = StateGraph(state_schema=GraphState)
     
@@ -125,6 +133,7 @@ def tool_for_mga_suggestions(messages: List[BaseMessage]):
     
     compiled_graph = state_graph.compile()
     final_state = compiled_graph.invoke(state)
+    print(f'ESTE ES EL FINAL STATE: {final_state}')
     return final_state['response']
 
 
