@@ -365,4 +365,4 @@ def delete_guideline(guideline_id):
     if not guideline_id:
         return jsonify({'error': 'id inválido'}), 400
     guidelines_db.delete_one({'_id': guideline_id})
-    return
+    return jsonify({'status': 200})

@@ -3,6 +3,7 @@ rates = [
     "A+ (A.M. Best Rated)", 
     "A (Excellent)", 
     "A- (Excellent)",
+    "B (Good)",
     "RRG (Non-rated)", 
     "(Non-admitted)", 
     ""

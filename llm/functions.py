@@ -5,8 +5,11 @@ from pathlib import Path
 from bson import ObjectId
 from difflib import get_close_matches
 
+from flask import jsonify
+from pymongo.operations import SearchIndexModel
 
 from langchain.schema import Document
+from llm.embedding import embedding_function
 
 
 
@@ -94,3 +97,193 @@ def parse_json_field(raw, default=None):
 def str_id(doc):
     doc['_id'] = str(doc['_id'])
     return doc
+
+# def stringify_section(guideline_data, guideline_label):
+#     guidelines_parts = []
+#     if isinstance(guideline_data, list):
+#         for item in guideline_data:
+#             if isinstance(item, dict):
+#                 guidelines_parts.append(item.get('name', 'Unknown'))
+#             elif isinstance(item, str):
+#                 guidelines_parts.append(item)
+#             else:
+#                 guidelines_parts.append('Unknown')
+#     elif isinstance(guideline_data, str):
+#         guidelines_parts.append(guideline_data)
+#     else:
+#         guidelines_parts.append('No data available')
+#     return f'{guideline_label}: {', '.join(guidelines_parts)}'
+
+# def guideline_document_to_string(document):
+#     document_parts = []
+
+#     document_parts.append(f'MGA name: {document.get('mga_name', '')}')
+#     document_parts.append(f'Company name: {document.get('company_name', '')}')
+
+#     details = document.get('details', {})
+#     access_states = details.get('accessStates', [])
+#     coverages = details.get('coverages', [])
+#     guidelines = details.get('guidelines', {})
+
+#     document_parts.append(stringify_section(access_states, 'States of access'))
+#     document_parts.append(stringify_section(coverages, 'Coverages available'))
+
+#     if guidelines and isinstance(guidelines, dict):
+#         document_parts.append(stringify_section(guidelines.get('businessExperience'), 'Business experience guidelines'))
+#         document_parts.append(stringify_section(guidelines.get('commodities'), 'Commodities guidelines'))
+#         document_parts.append(stringify_section(guidelines.get('operationRadius'), 'Operation Radius guidelines'))
+#         document_parts.append(stringify_section(guidelines.get('vehicles'), 'Vehicles guidelines'))
+#         document_parts.append(stringify_section(guidelines.get('drivers'), 'Drivers guidelines'))
+#         document_parts.append(stringify_section(guidelines.get('operationTypes'), 'Operation types guidelines'))
+#         document_parts.append(stringify_section(guidelines.get('bor'), 'BOR guidelines'))
+#         document_parts.append(stringify_section(guidelines.get('additionalAuthorities'), 'Additional authorities guidelines'))
+#         document_parts.append(stringify_section(guidelines.get('others'), 'Others guidelines'))
+#     else:
+#         document_parts.append('Error: No guidelines available')
+
+#     return '\n'.join(document_parts)
+
+def process_mongo_atlas_vector_index(collection, index_name, model_dimensions=1024):
+    current_index = collection.list_search_indexes()
+    
+    if index_name in [index_name['name'] for index_name in current_index]:
+        print(f'{index_name} index already exist')
+        pass
+    else:
+        definition = {
+            "fields": [
+                {
+                    "type": "vector",
+                    "path": "embedding_mga_name",
+                    "numDimensions": model_dimensions,
+                    "similarity": "cosine"
+                },
+                {
+                    "type": "vector",
+                    "path": "embedding_company_name",
+                    "numDimensions": model_dimensions,
+                    "similarity": "cosine"
+                },
+                {
+                    "type": "vector",
+                    "path": "embedding_accessStates",
+                    "numDimensions": model_dimensions,
+                    "similarity": "cosine"
+                },
+                {
+                    "type": "vector",
+                    "path": "embedding_coverages",
+                    "numDimensions": model_dimensions,
+                    "similarity": "cosine"
+                },
+                {
+                    "type": "vector",
+                    "path": "embedding_businessExperience",
+                    "numDimensions": model_dimensions,
+                    "similarity": "cosine"
+                },
+                {
+                    "type": "vector",
+                    "path": "embedding_commodities",
+                    "numDimensions": model_dimensions,
+                    "similarity": "cosine"
+                },
+                {
+                    "type": "vector",
+                    "path": "embedding_operationRadius",
+                    "numDimensions": model_dimensions,
+                    "similarity": "cosine"
+                },
+                {
+                    "type": "vector",
+                    "path": "embedding_vehicles",
+                    "numDimensions": model_dimensions,
+                    "similarity": "cosine"
+                },
+                {
+                    "type": "vector",
+                    "path": "embedding_drivers",
+                    "numDimensions": model_dimensions,
+                    "similarity": "cosine"
+                },
+                {
+                    "type": "vector",
+                    "path": "embedding_operationTypes",
+                    "numDimensions": model_dimensions,
+                    "similarity": "cosine"
+                },
+                {
+                    "type": "vector",
+                    "path": "embedding_bor",
+                    "numDimensions": model_dimensions,
+                    "similarity": "cosine"
+                },
+                {
+                    "type": "vector",
+                    "path": "embedding_additionalAuthorities",
+                    "numDimensions": model_dimensions,
+                    "similarity": "cosine"
+                },
+                {
+                    "type": "vector",
+                    "path": "embedding_others",
+                    "numDimensions": model_dimensions,
+                    "similarity": "cosine"
+                },
+            ]
+        }
+        
+        vector_search_index = SearchIndexModel(
+            definition=definition,
+            name=index_name,
+            type="vectorSearch"
+        )
+        
+        collection.create_search_index(model=vector_search_index)
+        print(f'{index_name} index has been Successfuly created')
+
+def embed_document_fields(document):
+    embedded_fields = {}
+
+    mga_name = document.get('mga_name', '')
+    company_name = document.get('company_name', '')
+
+    if mga_name:
+        embedded_fields['embedding_mga_name'] = embedding_function.embed_query(f'passage: {mga_name}')
+    if company_name:
+        embedded_fields['embedding_company_name'] = embedding_function.embed_query(f'passage: {company_name}')
+
+    details = document.get('details', {})
+    
+    for key, value in details.items():
+
+        if isinstance(value, list):
+            parts = []
+            for element in value:
+                if isinstance(element, dict):
+                    parts.append(element.get('name', str(element)))
+                elif isinstance(element, str):
+                    parts.append(element)
+                else:
+                    parts.append(str(element))
+
+            if parts:
+                text = " ".join(parts)
+                embedded_fields[f'embedding_{key}'] = embedding_function.embed_query(f'passage: {text}')
+                    
+                    
+        elif isinstance(value, dict): 
+            for guideline_key, guideline_value in value.items():
+                if guideline_value == []:
+                    guideline_vector = embedding_function.embed_query(f'passage: No hay guidelines especificados para este campo')
+                    embedded_fields[f'embedding_{guideline_key}'] = guideline_vector
+                elif guideline_value:
+                    guidelines_stringified = ' '.join(guideline_value) 
+                    guideline_vector = embedding_function.embed_query(f'passage: {guidelines_stringified}')
+                    embedded_fields[f'embedding_{guideline_key}'] = guideline_vector
+
+    return embedded_fields               
+                            
+def vectorize_query(query):
+    vector = embedding_function.embed_query(query)
+    return vector
