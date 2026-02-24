@@ -23,77 +23,51 @@ def testing_store_embeddings():
     #     guidelines_db.update_one({'_id': guideline['_id']}, {'$set':{'embedding': guideline_vector}})
     #     print('Guidelines vectorizados y guardados exitosamente')
     
-    guidelines = guidelines_db.find({}, {'mga_id': 0, 'company_id': 0})
+    guidelines = mgas_db.find({}, {'mga_id': 0, 'company_id': 0})
     for guideline in guidelines:
         embedded_fields = embed_document_fields(guideline)
-        guidelines_db.update_one({'_id': guideline['_id']}, {"$set": embedded_fields})
+        mgas_db.update_one({'_id': guideline['_id']}, {"$set": embedded_fields})
         print(embedded_fields)
     return jsonify({'status': 200})
 
 @blp.route('/testing/vector_search', methods=['GET'])
 def testing_vector_search():
     testing_data = {
-        'state': 'TX',
-        'years_of_experience': '1',
-        'miles': '500',
-        'commodities': ['General Freight'],
+        'state': 'Arizona',
+        'businessExperience': '1',
+        'operationRadius': '300',
+        'commodities': ['dry van'],
         'drivers': [{'cdl_state': 'TX', 'date_of_birth': '1980-08-29', 'years_of_experience': 5}],
-        'coverages': [{'name': 'Auto Liability', 'limit': 1000000}],
-        'vehicles': [{'type': 'Tractor', 'year': 2015, 'value': 35000, 'deductible': 1000, 'gross_weight': 85000}],
+        'coverages': [{'name': 'Cargo', 'limit': 1000000}, {'name': 'General Liability', 'limit': 1000000}],
+        'vehicles': [{'type': 'Tractor', 'year': 2015, 'value': 35000, 'deductible': 1000, 'gross_weight': 85000}, {'type': 'Box Truck', 'year': 2015, 'value': 35000, 'deductible': 1000, 'gross_weight': 85000}],
         'additional_comments': 'El driver tambien es el dueño de la compañia'
     }
     
-    query_vector = embedding_function.embed_query(f'passage: {testing_data['state']}')
-
     pipeline = PipelineVectorSearch(
-        query_vector=query_vector,
-        path="embedding_accessStates",
         state=testing_data['state'],
-        years_of_experience='test',
-        miles='test',
-        commodities='test',
+        businessExperience=testing_data['businessExperience'],
+        operationRadius=testing_data['operationRadius'],
+        commodities=testing_data['commodities'],
         drivers='test',
-        coverages='test',
-        vehicles='test',
+        coverages=testing_data['coverages'],
+        vehicles=testing_data['vehicles'],
         additional_comments='test'
-        
     )
     
-    response = pipeline.query_state()
-
-
-    # query_vector = embedding_function.embed_query(f'passage: {template}')
-#     pipeline = [
-#     {
-#         "$vectorSearch": {
-#             "queryVector": query_vector,
-#             "path": "embedding_accessStates",
-#             "numCandidates": 5000,
-#             "limit": 20,
-#             "index": "guidelines_index"
-#         }
-#     },
-#     {
-#         "$addFields": {
-#             "score": { "$meta": "vectorSearchScore" }
-#         }
-#     },
-#     {
-#         "$match": {
-#             "$or": [
-#                 { "details.accessStates": { "$elemMatch": { "name": { "$regex": "Illinois|Todos", "$options": "i" } } } },
-#                 { "details.accessStates": { "$regex": "Illinois|Todos", "$options": "i" } }
-#             ]
-#         }
-#     }
-# ]
+    response_1 = pipeline.query_state()
+    print(f'ESTOS LOS IDS DE LAS COMPAÑIAS QUE PUEDEN TRABAJAR ESE ESTADO: {response_1}')
+    response_2 = pipeline.query_businessExperience()
+    print(f'ESTOS LOS IDS DE LAS COMPAÑIAS QUE PUEDEN TRABAJAR ESA EXPERIENCIA: {response_2}')
     
-
-    
-    for guideline in response:
-        print(f'ESTA ES LA MGA/COMPANY: {guideline['mga_name']}/{[guideline['company_name']]}\nESTOS SON LOS ESTADOS DE ACCESO: {guideline['details']['accessStates']}')
-        # print(f'ESTE ES EL SCORE: {guideline['score']}\nESTA ES LA MGA/COMPANY: {guideline['mga_name']}/{[guideline['company_name']]}\nESTOS SON LOS COMMODITIES: {guideline['details']['guidelines']['commodities']}')
-        # print(f'ESTE ES EL SCORE: {guideline['score']}\nESTA ES LA MGA/COMPANY: {guideline['mga_name']}/{[guideline['company_name']]}\nESTOS SON LOS DRIVERS: {guideline['details']['guidelines']['drivers']}')
+    # for guideline in response:
+    #     # print(f'ESTE ES EL SCORE: {guideline['score']}\nESTA ES LA MGA/COMPANY: {guideline['mga_name']}/{[guideline['company_name']]}\ESTOS SON LOS VEHICLES: {guideline['details']['guidelines']['vehicles']}')
+    #     # print(f'ESTE ES EL SCORE: {guideline['score']}\nESTA ES LA MGA/COMPANY: {guideline['mga_name']}/{[guideline['company_name']]}\nESTAS SON LAS COVERTURAS: {guideline['details']['coverages']}')
+    #     # print(f'ESTE ES EL SCORE: {guideline['score']}\nESTA ES LA MGA/COMPANY: {guideline['mga_name']}/{[guideline['company_name']]}\nESTAS SON LAS COMMODITIES: {guideline['details']['guidelines']['commodities']}')
+    #     # print(f'ESTE ES EL SCORE: {guideline['score']}\nESTA ES LA MGA/COMPANY: {guideline['mga_name']}/{[guideline['company_name']]}\nESTOS SON LOS TERMINOS DE EXPERIENCIA DE NEGOCIO: {guideline['details']['guidelines']['operationRadius']}')
+    #     # print(f'ESTE ES EL SCORE: {guideline['score']}\nESTA ES LA MGA/COMPANY: {guideline['mga_name']}/{[guideline['company_name']]}\nESTOS SON LOS TERMINOS DE EXPERIENCIA DE NEGOCIO: {guideline['details']['guidelines']['businessExperience']}')
+    #     # print(f'ESTE ES EL SCORE: {guideline['score']}\nESTA ES LA MGA/COMPANY: {guideline['mga_name']}/{[guideline['company_name']]}\nESTOS SON LOS ESTADOS DE ACCESO: {guideline['details']['accessStates']}')
+    #     # print(f'ESTE ES EL SCORE: {guideline['score']}\nESTA ES LA MGA/COMPANY: {guideline['mga_name']}/{[guideline['company_name']]}\nESTOS SON LOS COMMODITIES: {guideline['details']['guidelines']['commodities']}')
+    #     # print(f'ESTE ES EL SCORE: {guideline['score']}\nESTA ES LA MGA/COMPANY: {guideline['mga_name']}/{[guideline['company_name']]}\nESTOS SON LOS DRIVERS: {guideline['details']['guidelines']['drivers']}')
     return jsonify({'status': 200})
 
 

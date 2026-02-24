@@ -16,14 +16,14 @@ def submit_client_data():
         
         if not data.get('state'):
             return jsonify({'error': 'State es requerido'}), 400
-        if not data.get('years_of_experience'):
+        if not data.get('businessExperience'):
             return jsonify({'error': 'Years of Experience es requerido'}), 400
                 
         # client_data = {
         #     'state': data['state'],
-        #     'years_of_experience': int(data['years_of_experience']) if data['years_of_experience'] else 0,
+        #     'businessExperience': int(data['businessExperience']) if data['years_of_experience'] else 0,
         #     'commodities': data['commodities'],
-        #     'miles': data['miles'],
+        #     'operationRadius': data['operationRadius'],
         #     'drivers': data['drivers'],
         #     'coverages': data['coverages'],
         #     'vehicles': data['vehicles'],

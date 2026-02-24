@@ -1,7 +1,7 @@
 from flask import Flask
 from dotenv import load_dotenv
 
-from llm.db import guidelines_db
+from llm.db import guidelines_db, mgas_db
 from routes.testing import blp as TestingBlueprint
 from routes.prompts import blp as PromptsBlueprint
 from routes.chat_ai import blp as ChatToAIBlueprint
@@ -25,5 +25,6 @@ def create_app():
     app.register_blueprint(GuidelinesManagerBlueprint)
     
     process_mongo_atlas_vector_index(guidelines_db, 'guidelines_index')
+    process_mongo_atlas_vector_index(mgas_db, 'mga_index')
     
     return app

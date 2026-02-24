@@ -103,7 +103,7 @@ def tool_for_matching_mga():
     "Recomienda las mejores MGA para cotizar a un cliente basándose en sus características específicas. "
     "Usa esta herramienta cuando el usuario proporcione datos estructurados del cliente (JSON) con información como: "
     "estado, años de experiencia, millaje, commodities, conductores, coberturas y vehículos. "
-    "Formato esperado: {'state': '', 'years_of_experience': '', 'miles': '', 'commodities': [], 'drivers': [], 'coverages': [], 'vehicles': [], 'additional_comments': ''}"
+    "Formato esperado: {'state': '', 'businessExperience': '', 'operationRadius': '', 'commodities': [], 'drivers': [], 'coverages': [], 'vehicles': [], 'additional_comments': ''}"
 ))
 def tool_for_mga_suggestions(messages: List[BaseMessage]):
     print('ENTRÓ A LA TOOL DE MGA SUGGESTIONS!!!!')

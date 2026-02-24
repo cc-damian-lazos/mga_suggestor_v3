@@ -105,7 +105,7 @@ function addDriver() {
             <div class="form-row">
                 <div class="form-group">
                     <label for="driver-experience-${driverCounter}">Years of Experience</label>
-                    <input type="number" id="driver-experience-${driverCounter}" name="drivers[${driverCounter}][years_of_experience]" min="0" max="50">
+                    <input type="number" id="driver-experience-${driverCounter}" name="drivers[${driverCounter}][years_of_experience]" min="0">
                 </div>
             </div>
         </div>
@@ -270,8 +270,8 @@ async function handleSubmit(event) {
 function collectFormData() {
     return {
         state: document.getElementById('state').value,
-        years_of_experience: document.getElementById('yearsExperience').value,
-        miles: document.getElementById('miles').value || 0,
+        businessExperience: document.getElementById('businessExperience').value,
+        operationRadius: document.getElementById('operationRadius').value || 0,
         commodities: document.getElementById('commodities').value
             .split(',')
             .map(c => c.trim())
@@ -314,10 +314,10 @@ function validateFormData(data) {
         return false;
     }
     
-    if (!data.years_of_experience || data.years_of_experience < 0) {
-        showError('Years of Experience es requerido y debe ser mayor a 0');
-        return false;
-    }
+    // if (!data.years_of_experience || data.years_of_experience < 0) {
+    //     showError('Years of Experience es requerido y debe ser mayor a 0');
+    //     return false;
+    // }
     
     return true;
 }

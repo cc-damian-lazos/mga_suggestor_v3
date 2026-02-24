@@ -145,93 +145,129 @@ def str_id(doc):
 
 def process_mongo_atlas_vector_index(collection, index_name, model_dimensions=1024):
     current_index = collection.list_search_indexes()
-    
+        
     if index_name in [index_name['name'] for index_name in current_index]:
         print(f'{index_name} index already exist')
         pass
     else:
-        definition = {
-            "fields": [
-                {
-                    "type": "vector",
-                    "path": "embedding_mga_name",
-                    "numDimensions": model_dimensions,
-                    "similarity": "cosine"
-                },
-                {
-                    "type": "vector",
-                    "path": "embedding_company_name",
-                    "numDimensions": model_dimensions,
-                    "similarity": "cosine"
-                },
-                {
-                    "type": "vector",
-                    "path": "embedding_accessStates",
-                    "numDimensions": model_dimensions,
-                    "similarity": "cosine"
-                },
-                {
-                    "type": "vector",
-                    "path": "embedding_coverages",
-                    "numDimensions": model_dimensions,
-                    "similarity": "cosine"
-                },
-                {
-                    "type": "vector",
-                    "path": "embedding_businessExperience",
-                    "numDimensions": model_dimensions,
-                    "similarity": "cosine"
-                },
-                {
-                    "type": "vector",
-                    "path": "embedding_commodities",
-                    "numDimensions": model_dimensions,
-                    "similarity": "cosine"
-                },
-                {
-                    "type": "vector",
-                    "path": "embedding_operationRadius",
-                    "numDimensions": model_dimensions,
-                    "similarity": "cosine"
-                },
-                {
-                    "type": "vector",
-                    "path": "embedding_vehicles",
-                    "numDimensions": model_dimensions,
-                    "similarity": "cosine"
-                },
-                {
-                    "type": "vector",
-                    "path": "embedding_drivers",
-                    "numDimensions": model_dimensions,
-                    "similarity": "cosine"
-                },
-                {
-                    "type": "vector",
-                    "path": "embedding_operationTypes",
-                    "numDimensions": model_dimensions,
-                    "similarity": "cosine"
-                },
-                {
-                    "type": "vector",
-                    "path": "embedding_bor",
-                    "numDimensions": model_dimensions,
-                    "similarity": "cosine"
-                },
-                {
-                    "type": "vector",
-                    "path": "embedding_additionalAuthorities",
-                    "numDimensions": model_dimensions,
-                    "similarity": "cosine"
-                },
-                {
-                    "type": "vector",
-                    "path": "embedding_others",
-                    "numDimensions": model_dimensions,
-                    "similarity": "cosine"
-                },
-            ]
-        }
+        if index_name == 'guidelines_index':
+            definition = {
+                "fields": [
+                    {
+                        "type": "vector",
+                        "path": "embedding_mga_name",
+                        "numDimensions": model_dimensions,
+                        "similarity": "cosine"
+                    },
+                    {
+                        "type": "vector",
+                        "path": "embedding_company_name",
+                        "numDimensions": model_dimensions,
+                        "similarity": "cosine"
+                    },
+                    {
+                        "type": "vector",
+                        "path": "embedding_accessStates",
+                        "numDimensions": model_dimensions,
+                        "similarity": "cosine"
+                    },
+                    {
+                        "type": "vector",
+                        "path": "embedding_coverages",
+                        "numDimensions": model_dimensions,
+                        "similarity": "cosine"
+                    },
+                    {
+                        "type": "vector",
+                        "path": "embedding_businessExperience",
+                        "numDimensions": model_dimensions,
+                        "similarity": "cosine"
+                    },
+                    {
+                        "type": "vector",
+                        "path": "embedding_commodities",
+                        "numDimensions": model_dimensions,
+                        "similarity": "cosine"
+                    },
+                    {
+                        "type": "vector",
+                        "path": "embedding_operationRadius",
+                        "numDimensions": model_dimensions,
+                        "similarity": "cosine"
+                    },
+                    {
+                        "type": "vector",
+                        "path": "embedding_vehicles",
+                        "numDimensions": model_dimensions,
+                        "similarity": "cosine"
+                    },
+                    {
+                        "type": "vector",
+                        "path": "embedding_drivers",
+                        "numDimensions": model_dimensions,
+                        "similarity": "cosine"
+                    },
+                    {
+                        "type": "vector",
+                        "path": "embedding_operationTypes",
+                        "numDimensions": model_dimensions,
+                        "similarity": "cosine"
+                    },
+                    {
+                        "type": "vector",
+                        "path": "embedding_bor",
+                        "numDimensions": model_dimensions,
+                        "similarity": "cosine"
+                    },
+                    {
+                        "type": "vector",
+                        "path": "embedding_additionalAuthorities",
+                        "numDimensions": model_dimensions,
+                        "similarity": "cosine"
+                    },
+                    {
+                        "type": "vector",
+                        "path": "embedding_others",
+                        "numDimensions": model_dimensions,
+                        "similarity": "cosine"
+                    },
+                ]
+            }
+        elif index_name == 'mga_index':
+            definition = {
+                "fields": [
+                    {
+                        "type": "vector",
+                        "path": "embedding_accessStates",
+                        "numDimensions": model_dimensions,
+                        "similarity": "cosine"
+                    },
+                    {
+                        "type": "vector",
+                        "path": "embedding_additionalCoverages",
+                        "numDimensions": model_dimensions,
+                        "similarity": "cosine"
+                    },
+                    {
+                        "type": "vector",
+                        "path": "embedding_generals",
+                        "numDimensions": model_dimensions,
+                        "similarity": "cosine"
+                    },
+                    {
+                        "type": "vector",
+                        "path": "embedding_quotingOptions",
+                        "numDimensions": model_dimensions,
+                        "similarity": "cosine"
+                    },
+                    {
+                        "type": "vector",
+                        "path": "embedding_quotingRequirements",
+                        "numDimensions": model_dimensions,
+                        "similarity": "cosine"
+                    },
+                ]
+            }
         
         vector_search_index = SearchIndexModel(
             definition=definition,
